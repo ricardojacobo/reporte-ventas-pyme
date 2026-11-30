@@ -1,0 +1,2920 @@
+fecha,producto,categoria,unidades,precio,costo,venta,utilidad
+2025-11-01,Café americano,Bebidas,60,35,9,2100,1560
+2025-11-01,Latte,Bebidas,45,55,15,2475,1800
+2025-11-01,Frappé,Bebidas,28,65,20,1820,1260
+2025-11-01,Té chai,Bebidas,8,50,12,400,304
+2025-11-01,Pan dulce,Panadería,45,22,8,990,630
+2025-11-01,Croissant,Panadería,24,38,14,912,576
+2025-11-01,Baguette de jamón,Alimentos,15,85,38,1275,705
+2025-11-01,Ensalada,Alimentos,11,95,42,1045,583
+2025-11-02,Café americano,Bebidas,45,35,9,1575,1170
+2025-11-02,Latte,Bebidas,34,55,15,1870,1360
+2025-11-02,Frappé,Bebidas,24,65,20,1560,1080
+2025-11-02,Té chai,Bebidas,9,50,12,450,342
+2025-11-02,Pan dulce,Panadería,41,22,8,902,574
+2025-11-02,Croissant,Panadería,21,38,14,798,504
+2025-11-02,Baguette de jamón,Alimentos,19,85,38,1615,893
+2025-11-02,Ensalada,Alimentos,7,95,42,665,371
+2025-11-03,Café americano,Bebidas,46,35,9,1610,1196
+2025-11-03,Latte,Bebidas,31,55,15,1705,1240
+2025-11-03,Frappé,Bebidas,17,65,20,1105,765
+2025-11-03,Té chai,Bebidas,6,50,12,300,228
+2025-11-03,Pan dulce,Panadería,38,22,8,836,532
+2025-11-03,Croissant,Panadería,17,38,14,646,408
+2025-11-03,Baguette de jamón,Alimentos,13,85,38,1105,611
+2025-11-03,Ensalada,Alimentos,3,95,42,285,159
+2025-11-04,Café americano,Bebidas,34,35,9,1190,884
+2025-11-04,Latte,Bebidas,34,55,15,1870,1360
+2025-11-04,Frappé,Bebidas,9,65,20,585,405
+2025-11-04,Té chai,Bebidas,8,50,12,400,304
+2025-11-04,Pan dulce,Panadería,36,22,8,792,504
+2025-11-04,Croissant,Panadería,18,38,14,684,432
+2025-11-04,Baguette de jamón,Alimentos,16,85,38,1360,752
+2025-11-04,Ensalada,Alimentos,1,95,42,95,53
+2025-11-05,Café americano,Bebidas,44,35,9,1540,1144
+2025-11-05,Latte,Bebidas,22,55,15,1210,880
+2025-11-05,Frappé,Bebidas,13,65,20,845,585
+2025-11-05,Té chai,Bebidas,9,50,12,450,342
+2025-11-05,Pan dulce,Panadería,31,22,8,682,434
+2025-11-05,Croissant,Panadería,14,38,14,532,336
+2025-11-05,Baguette de jamón,Alimentos,15,85,38,1275,705
+2025-11-05,Ensalada,Alimentos,5,95,42,475,265
+2025-11-06,Café americano,Bebidas,36,35,9,1260,936
+2025-11-06,Latte,Bebidas,32,55,15,1760,1280
+2025-11-06,Frappé,Bebidas,17,65,20,1105,765
+2025-11-06,Té chai,Bebidas,11,50,12,550,418
+2025-11-06,Pan dulce,Panadería,25,22,8,550,350
+2025-11-06,Croissant,Panadería,14,38,14,532,336
+2025-11-06,Baguette de jamón,Alimentos,7,85,38,595,329
+2025-11-06,Ensalada,Alimentos,5,95,42,475,265
+2025-11-07,Café americano,Bebidas,56,35,9,1960,1456
+2025-11-07,Latte,Bebidas,33,55,15,1815,1320
+2025-11-07,Frappé,Bebidas,18,65,20,1170,810
+2025-11-07,Té chai,Bebidas,16,50,12,800,608
+2025-11-07,Pan dulce,Panadería,34,22,8,748,476
+2025-11-07,Croissant,Panadería,14,38,14,532,336
+2025-11-07,Baguette de jamón,Alimentos,11,85,38,935,517
+2025-11-07,Ensalada,Alimentos,6,95,42,570,318
+2025-11-08,Café americano,Bebidas,57,35,9,1995,1482
+2025-11-08,Latte,Bebidas,43,55,15,2365,1720
+2025-11-08,Frappé,Bebidas,33,65,20,2145,1485
+2025-11-08,Té chai,Bebidas,12,50,12,600,456
+2025-11-08,Pan dulce,Panadería,54,22,8,1188,756
+2025-11-08,Croissant,Panadería,32,38,14,1216,768
+2025-11-08,Baguette de jamón,Alimentos,16,85,38,1360,752
+2025-11-08,Ensalada,Alimentos,10,95,42,950,530
+2025-11-09,Café americano,Bebidas,60,35,9,2100,1560
+2025-11-09,Latte,Bebidas,35,55,15,1925,1400
+2025-11-09,Frappé,Bebidas,28,65,20,1820,1260
+2025-11-09,Té chai,Bebidas,21,50,12,1050,798
+2025-11-09,Pan dulce,Panadería,38,22,8,836,532
+2025-11-09,Croissant,Panadería,16,38,14,608,384
+2025-11-09,Baguette de jamón,Alimentos,17,85,38,1445,799
+2025-11-09,Ensalada,Alimentos,6,95,42,570,318
+2025-11-10,Café americano,Bebidas,35,35,9,1225,910
+2025-11-10,Latte,Bebidas,31,55,15,1705,1240
+2025-11-10,Frappé,Bebidas,18,65,20,1170,810
+2025-11-10,Té chai,Bebidas,11,50,12,550,418
+2025-11-10,Pan dulce,Panadería,41,22,8,902,574
+2025-11-10,Croissant,Panadería,19,38,14,722,456
+2025-11-10,Baguette de jamón,Alimentos,11,85,38,935,517
+2025-11-10,Ensalada,Alimentos,5,95,42,475,265
+2025-11-11,Café americano,Bebidas,41,35,9,1435,1066
+2025-11-11,Latte,Bebidas,20,55,15,1100,800
+2025-11-11,Frappé,Bebidas,22,65,20,1430,990
+2025-11-11,Té chai,Bebidas,13,50,12,650,494
+2025-11-11,Pan dulce,Panadería,41,22,8,902,574
+2025-11-11,Croissant,Panadería,16,38,14,608,384
+2025-11-11,Baguette de jamón,Alimentos,11,85,38,935,517
+2025-11-11,Ensalada,Alimentos,8,95,42,760,424
+2025-11-12,Café americano,Bebidas,28,35,9,980,728
+2025-11-12,Latte,Bebidas,25,55,15,1375,1000
+2025-11-12,Frappé,Bebidas,25,65,20,1625,1125
+2025-11-12,Té chai,Bebidas,8,50,12,400,304
+2025-11-12,Pan dulce,Panadería,27,22,8,594,378
+2025-11-12,Croissant,Panadería,8,38,14,304,192
+2025-11-12,Baguette de jamón,Alimentos,5,85,38,425,235
+2025-11-12,Ensalada,Alimentos,6,95,42,570,318
+2025-11-13,Café americano,Bebidas,33,35,9,1155,858
+2025-11-13,Latte,Bebidas,24,55,15,1320,960
+2025-11-13,Frappé,Bebidas,17,65,20,1105,765
+2025-11-13,Té chai,Bebidas,9,50,12,450,342
+2025-11-13,Pan dulce,Panadería,26,22,8,572,364
+2025-11-13,Croissant,Panadería,10,38,14,380,240
+2025-11-13,Baguette de jamón,Alimentos,15,85,38,1275,705
+2025-11-13,Ensalada,Alimentos,8,95,42,760,424
+2025-11-14,Café americano,Bebidas,35,35,9,1225,910
+2025-11-14,Latte,Bebidas,28,55,15,1540,1120
+2025-11-14,Frappé,Bebidas,14,65,20,910,630
+2025-11-14,Té chai,Bebidas,9,50,12,450,342
+2025-11-14,Pan dulce,Panadería,33,22,8,726,462
+2025-11-14,Croissant,Panadería,23,38,14,874,552
+2025-11-14,Baguette de jamón,Alimentos,10,85,38,850,470
+2025-11-14,Ensalada,Alimentos,10,95,42,950,530
+2025-11-15,Café americano,Bebidas,56,35,9,1960,1456
+2025-11-15,Latte,Bebidas,42,55,15,2310,1680
+2025-11-15,Frappé,Bebidas,34,65,20,2210,1530
+2025-11-15,Té chai,Bebidas,22,50,12,1100,836
+2025-11-15,Pan dulce,Panadería,49,22,8,1078,686
+2025-11-15,Croissant,Panadería,18,38,14,684,432
+2025-11-15,Baguette de jamón,Alimentos,10,85,38,850,470
+2025-11-15,Ensalada,Alimentos,10,95,42,950,530
+2025-11-16,Café americano,Bebidas,44,35,9,1540,1144
+2025-11-16,Latte,Bebidas,41,55,15,2255,1640
+2025-11-16,Frappé,Bebidas,29,65,20,1885,1305
+2025-11-16,Té chai,Bebidas,12,50,12,600,456
+2025-11-16,Pan dulce,Panadería,53,22,8,1166,742
+2025-11-16,Croissant,Panadería,20,38,14,760,480
+2025-11-16,Baguette de jamón,Alimentos,11,85,38,935,517
+2025-11-16,Ensalada,Alimentos,15,95,42,1425,795
+2025-11-17,Café americano,Bebidas,42,35,9,1470,1092
+2025-11-17,Latte,Bebidas,34,55,15,1870,1360
+2025-11-17,Frappé,Bebidas,17,65,20,1105,765
+2025-11-17,Té chai,Bebidas,13,50,12,650,494
+2025-11-17,Pan dulce,Panadería,31,22,8,682,434
+2025-11-17,Croissant,Panadería,18,38,14,684,432
+2025-11-17,Baguette de jamón,Alimentos,8,85,38,680,376
+2025-11-17,Ensalada,Alimentos,4,95,42,380,212
+2025-11-18,Café americano,Bebidas,46,35,9,1610,1196
+2025-11-18,Latte,Bebidas,34,55,15,1870,1360
+2025-11-18,Frappé,Bebidas,22,65,20,1430,990
+2025-11-18,Té chai,Bebidas,14,50,12,700,532
+2025-11-18,Pan dulce,Panadería,29,22,8,638,406
+2025-11-18,Croissant,Panadería,16,38,14,608,384
+2025-11-18,Baguette de jamón,Alimentos,13,85,38,1105,611
+2025-11-18,Ensalada,Alimentos,7,95,42,665,371
+2025-11-19,Café americano,Bebidas,42,35,9,1470,1092
+2025-11-19,Latte,Bebidas,35,55,15,1925,1400
+2025-11-19,Frappé,Bebidas,13,65,20,845,585
+2025-11-19,Té chai,Bebidas,10,50,12,500,380
+2025-11-19,Pan dulce,Panadería,37,22,8,814,518
+2025-11-19,Croissant,Panadería,13,38,14,494,312
+2025-11-19,Baguette de jamón,Alimentos,14,85,38,1190,658
+2025-11-19,Ensalada,Alimentos,5,95,42,475,265
+2025-11-20,Café americano,Bebidas,32,35,9,1120,832
+2025-11-20,Latte,Bebidas,25,55,15,1375,1000
+2025-11-20,Frappé,Bebidas,19,65,20,1235,855
+2025-11-20,Té chai,Bebidas,9,50,12,450,342
+2025-11-20,Pan dulce,Panadería,30,22,8,660,420
+2025-11-20,Croissant,Panadería,14,38,14,532,336
+2025-11-20,Baguette de jamón,Alimentos,11,85,38,935,517
+2025-11-20,Ensalada,Alimentos,9,95,42,855,477
+2025-11-21,Café americano,Bebidas,42,35,9,1470,1092
+2025-11-21,Latte,Bebidas,28,55,15,1540,1120
+2025-11-21,Frappé,Bebidas,18,65,20,1170,810
+2025-11-21,Té chai,Bebidas,13,50,12,650,494
+2025-11-21,Pan dulce,Panadería,42,22,8,924,588
+2025-11-21,Croissant,Panadería,10,38,14,380,240
+2025-11-21,Baguette de jamón,Alimentos,16,85,38,1360,752
+2025-11-21,Ensalada,Alimentos,5,95,42,475,265
+2025-11-22,Café americano,Bebidas,51,35,9,1785,1326
+2025-11-22,Latte,Bebidas,40,55,15,2200,1600
+2025-11-22,Frappé,Bebidas,21,65,20,1365,945
+2025-11-22,Té chai,Bebidas,16,50,12,800,608
+2025-11-22,Pan dulce,Panadería,50,22,8,1100,700
+2025-11-22,Croissant,Panadería,17,38,14,646,408
+2025-11-22,Baguette de jamón,Alimentos,12,85,38,1020,564
+2025-11-22,Ensalada,Alimentos,10,95,42,950,530
+2025-11-23,Café americano,Bebidas,53,35,9,1855,1378
+2025-11-23,Latte,Bebidas,23,55,15,1265,920
+2025-11-23,Frappé,Bebidas,21,65,20,1365,945
+2025-11-23,Té chai,Bebidas,14,50,12,700,532
+2025-11-23,Pan dulce,Panadería,36,22,8,792,504
+2025-11-23,Croissant,Panadería,27,38,14,1026,648
+2025-11-23,Baguette de jamón,Alimentos,18,85,38,1530,846
+2025-11-23,Ensalada,Alimentos,11,95,42,1045,583
+2025-11-24,Café americano,Bebidas,48,35,9,1680,1248
+2025-11-24,Latte,Bebidas,28,55,15,1540,1120
+2025-11-24,Frappé,Bebidas,12,65,20,780,540
+2025-11-24,Té chai,Bebidas,15,50,12,750,570
+2025-11-24,Pan dulce,Panadería,29,22,8,638,406
+2025-11-24,Croissant,Panadería,12,38,14,456,288
+2025-11-24,Baguette de jamón,Alimentos,18,85,38,1530,846
+2025-11-24,Ensalada,Alimentos,2,95,42,190,106
+2025-11-25,Café americano,Bebidas,36,35,9,1260,936
+2025-11-25,Latte,Bebidas,30,55,15,1650,1200
+2025-11-25,Frappé,Bebidas,12,65,20,780,540
+2025-11-25,Té chai,Bebidas,9,50,12,450,342
+2025-11-25,Pan dulce,Panadería,39,22,8,858,546
+2025-11-25,Croissant,Panadería,14,38,14,532,336
+2025-11-25,Baguette de jamón,Alimentos,11,85,38,935,517
+2025-11-25,Ensalada,Alimentos,5,95,42,475,265
+2025-11-26,Café americano,Bebidas,38,35,9,1330,988
+2025-11-26,Latte,Bebidas,20,55,15,1100,800
+2025-11-26,Frappé,Bebidas,21,65,20,1365,945
+2025-11-26,Té chai,Bebidas,13,50,12,650,494
+2025-11-26,Pan dulce,Panadería,30,22,8,660,420
+2025-11-26,Croissant,Panadería,21,38,14,798,504
+2025-11-26,Baguette de jamón,Alimentos,12,85,38,1020,564
+2025-11-26,Ensalada,Alimentos,4,95,42,380,212
+2025-11-27,Café americano,Bebidas,48,35,9,1680,1248
+2025-11-27,Latte,Bebidas,34,55,15,1870,1360
+2025-11-27,Frappé,Bebidas,19,65,20,1235,855
+2025-11-27,Té chai,Bebidas,8,50,12,400,304
+2025-11-27,Pan dulce,Panadería,29,22,8,638,406
+2025-11-27,Croissant,Panadería,14,38,14,532,336
+2025-11-27,Baguette de jamón,Alimentos,10,85,38,850,470
+2025-11-27,Ensalada,Alimentos,8,95,42,760,424
+2025-11-28,Café americano,Bebidas,37,35,9,1295,962
+2025-11-28,Latte,Bebidas,23,55,15,1265,920
+2025-11-28,Frappé,Bebidas,17,65,20,1105,765
+2025-11-28,Té chai,Bebidas,8,50,12,400,304
+2025-11-28,Pan dulce,Panadería,36,22,8,792,504
+2025-11-28,Croissant,Panadería,22,38,14,836,528
+2025-11-28,Baguette de jamón,Alimentos,10,85,38,850,470
+2025-11-28,Ensalada,Alimentos,7,95,42,665,371
+2025-11-29,Café americano,Bebidas,64,35,9,2240,1664
+2025-11-29,Latte,Bebidas,39,55,15,2145,1560
+2025-11-29,Frappé,Bebidas,29,65,20,1885,1305
+2025-11-29,Té chai,Bebidas,15,50,12,750,570
+2025-11-29,Pan dulce,Panadería,58,22,8,1276,812
+2025-11-29,Croissant,Panadería,17,38,14,646,408
+2025-11-29,Baguette de jamón,Alimentos,10,85,38,850,470
+2025-11-29,Ensalada,Alimentos,6,95,42,570,318
+2025-11-30,Café americano,Bebidas,48,35,9,1680,1248
+2025-11-30,Latte,Bebidas,37,55,15,2035,1480
+2025-11-30,Frappé,Bebidas,21,65,20,1365,945
+2025-11-30,Té chai,Bebidas,8,50,12,400,304
+2025-11-30,Pan dulce,Panadería,41,22,8,902,574
+2025-11-30,Croissant,Panadería,20,38,14,760,480
+2025-11-30,Baguette de jamón,Alimentos,21,85,38,1785,987
+2025-11-30,Ensalada,Alimentos,9,95,42,855,477
+2025-12-01,Café americano,Bebidas,43,35,9,1505,1118
+2025-12-01,Latte,Bebidas,25,55,15,1375,1000
+2025-12-01,Frappé,Bebidas,21,65,20,1365,945
+2025-12-01,Té chai,Bebidas,3,50,12,150,114
+2025-12-01,Pan dulce,Panadería,45,22,8,990,630
+2025-12-01,Croissant,Panadería,12,38,14,456,288
+2025-12-01,Baguette de jamón,Alimentos,7,85,38,595,329
+2025-12-01,Ensalada,Alimentos,4,95,42,380,212
+2025-12-02,Café americano,Bebidas,48,35,9,1680,1248
+2025-12-02,Latte,Bebidas,22,55,15,1210,880
+2025-12-02,Frappé,Bebidas,23,65,20,1495,1035
+2025-12-02,Té chai,Bebidas,15,50,12,750,570
+2025-12-02,Pan dulce,Panadería,32,22,8,704,448
+2025-12-02,Croissant,Panadería,14,38,14,532,336
+2025-12-02,Baguette de jamón,Alimentos,13,85,38,1105,611
+2025-12-02,Ensalada,Alimentos,3,95,42,285,159
+2025-12-03,Café americano,Bebidas,37,35,9,1295,962
+2025-12-03,Latte,Bebidas,22,55,15,1210,880
+2025-12-03,Frappé,Bebidas,21,65,20,1365,945
+2025-12-03,Té chai,Bebidas,8,50,12,400,304
+2025-12-03,Pan dulce,Panadería,37,22,8,814,518
+2025-12-03,Croissant,Panadería,11,38,14,418,264
+2025-12-03,Baguette de jamón,Alimentos,8,85,38,680,376
+2025-12-03,Ensalada,Alimentos,2,95,42,190,106
+2025-12-04,Café americano,Bebidas,49,35,9,1715,1274
+2025-12-04,Latte,Bebidas,30,55,15,1650,1200
+2025-12-04,Frappé,Bebidas,9,65,20,585,405
+2025-12-04,Té chai,Bebidas,8,50,12,400,304
+2025-12-04,Pan dulce,Panadería,42,22,8,924,588
+2025-12-04,Croissant,Panadería,17,38,14,646,408
+2025-12-04,Baguette de jamón,Alimentos,17,85,38,1445,799
+2025-12-04,Ensalada,Alimentos,10,95,42,950,530
+2025-12-05,Café americano,Bebidas,46,35,9,1610,1196
+2025-12-05,Latte,Bebidas,26,55,15,1430,1040
+2025-12-05,Frappé,Bebidas,24,65,20,1560,1080
+2025-12-05,Té chai,Bebidas,12,50,12,600,456
+2025-12-05,Pan dulce,Panadería,50,22,8,1100,700
+2025-12-05,Croissant,Panadería,23,38,14,874,552
+2025-12-05,Baguette de jamón,Alimentos,12,85,38,1020,564
+2025-12-05,Ensalada,Alimentos,11,95,42,1045,583
+2025-12-06,Café americano,Bebidas,47,35,9,1645,1222
+2025-12-06,Latte,Bebidas,35,55,15,1925,1400
+2025-12-06,Frappé,Bebidas,31,65,20,2015,1395
+2025-12-06,Té chai,Bebidas,11,50,12,550,418
+2025-12-06,Pan dulce,Panadería,49,22,8,1078,686
+2025-12-06,Croissant,Panadería,21,38,14,798,504
+2025-12-06,Baguette de jamón,Alimentos,15,85,38,1275,705
+2025-12-06,Ensalada,Alimentos,6,95,42,570,318
+2025-12-07,Café americano,Bebidas,49,35,9,1715,1274
+2025-12-07,Latte,Bebidas,31,55,15,1705,1240
+2025-12-07,Frappé,Bebidas,24,65,20,1560,1080
+2025-12-07,Té chai,Bebidas,13,50,12,650,494
+2025-12-07,Pan dulce,Panadería,42,22,8,924,588
+2025-12-07,Croissant,Panadería,13,38,14,494,312
+2025-12-07,Baguette de jamón,Alimentos,14,85,38,1190,658
+2025-12-07,Ensalada,Alimentos,6,95,42,570,318
+2025-12-08,Café americano,Bebidas,48,35,9,1680,1248
+2025-12-08,Latte,Bebidas,32,55,15,1760,1280
+2025-12-08,Frappé,Bebidas,16,65,20,1040,720
+2025-12-08,Té chai,Bebidas,6,50,12,300,228
+2025-12-08,Pan dulce,Panadería,26,22,8,572,364
+2025-12-08,Croissant,Panadería,21,38,14,798,504
+2025-12-08,Baguette de jamón,Alimentos,11,85,38,935,517
+2025-12-08,Ensalada,Alimentos,7,95,42,665,371
+2025-12-09,Café americano,Bebidas,49,35,9,1715,1274
+2025-12-09,Latte,Bebidas,28,55,15,1540,1120
+2025-12-09,Frappé,Bebidas,18,65,20,1170,810
+2025-12-09,Té chai,Bebidas,9,50,12,450,342
+2025-12-09,Pan dulce,Panadería,35,22,8,770,490
+2025-12-09,Croissant,Panadería,11,38,14,418,264
+2025-12-09,Baguette de jamón,Alimentos,9,85,38,765,423
+2025-12-09,Ensalada,Alimentos,3,95,42,285,159
+2025-12-10,Café americano,Bebidas,42,35,9,1470,1092
+2025-12-10,Latte,Bebidas,26,55,15,1430,1040
+2025-12-10,Frappé,Bebidas,22,65,20,1430,990
+2025-12-10,Té chai,Bebidas,10,50,12,500,380
+2025-12-10,Pan dulce,Panadería,45,22,8,990,630
+2025-12-10,Croissant,Panadería,7,38,14,266,168
+2025-12-10,Baguette de jamón,Alimentos,15,85,38,1275,705
+2025-12-10,Ensalada,Alimentos,6,95,42,570,318
+2025-12-11,Café americano,Bebidas,27,35,9,945,702
+2025-12-11,Latte,Bebidas,21,55,15,1155,840
+2025-12-11,Frappé,Bebidas,20,65,20,1300,900
+2025-12-11,Té chai,Bebidas,15,50,12,750,570
+2025-12-11,Pan dulce,Panadería,39,22,8,858,546
+2025-12-11,Croissant,Panadería,18,38,14,684,432
+2025-12-11,Baguette de jamón,Alimentos,10,85,38,850,470
+2025-12-11,Ensalada,Alimentos,8,95,42,760,424
+2025-12-12,Café americano,Bebidas,37,35,9,1295,962
+2025-12-12,Latte,Bebidas,26,55,15,1430,1040
+2025-12-12,Frappé,Bebidas,21,65,20,1365,945
+2025-12-12,Té chai,Bebidas,15,50,12,750,570
+2025-12-12,Pan dulce,Panadería,38,22,8,836,532
+2025-12-12,Croissant,Panadería,15,38,14,570,360
+2025-12-12,Baguette de jamón,Alimentos,7,85,38,595,329
+2025-12-12,Ensalada,Alimentos,4,95,42,380,212
+2025-12-13,Café americano,Bebidas,47,35,9,1645,1222
+2025-12-13,Latte,Bebidas,45,55,15,2475,1800
+2025-12-13,Frappé,Bebidas,27,65,20,1755,1215
+2025-12-13,Té chai,Bebidas,11,50,12,550,418
+2025-12-13,Pan dulce,Panadería,43,22,8,946,602
+2025-12-13,Croissant,Panadería,29,38,14,1102,696
+2025-12-13,Baguette de jamón,Alimentos,17,85,38,1445,799
+2025-12-13,Ensalada,Alimentos,8,95,42,760,424
+2025-12-14,Café americano,Bebidas,52,35,9,1820,1352
+2025-12-14,Latte,Bebidas,40,55,15,2200,1600
+2025-12-14,Frappé,Bebidas,22,65,20,1430,990
+2025-12-14,Té chai,Bebidas,13,50,12,650,494
+2025-12-14,Pan dulce,Panadería,44,22,8,968,616
+2025-12-14,Croissant,Panadería,25,38,14,950,600
+2025-12-14,Baguette de jamón,Alimentos,20,85,38,1700,940
+2025-12-14,Ensalada,Alimentos,7,95,42,665,371
+2025-12-15,Café americano,Bebidas,33,35,9,1155,858
+2025-12-15,Latte,Bebidas,25,55,15,1375,1000
+2025-12-15,Frappé,Bebidas,23,65,20,1495,1035
+2025-12-15,Té chai,Bebidas,13,50,12,650,494
+2025-12-15,Pan dulce,Panadería,29,22,8,638,406
+2025-12-15,Croissant,Panadería,15,38,14,570,360
+2025-12-15,Baguette de jamón,Alimentos,18,85,38,1530,846
+2025-12-15,Ensalada,Alimentos,3,95,42,285,159
+2025-12-16,Café americano,Bebidas,49,35,9,1715,1274
+2025-12-16,Latte,Bebidas,22,55,15,1210,880
+2025-12-16,Frappé,Bebidas,19,65,20,1235,855
+2025-12-16,Té chai,Bebidas,12,50,12,600,456
+2025-12-16,Pan dulce,Panadería,35,22,8,770,490
+2025-12-16,Croissant,Panadería,14,38,14,532,336
+2025-12-16,Baguette de jamón,Alimentos,11,85,38,935,517
+2025-12-16,Ensalada,Alimentos,11,95,42,1045,583
+2025-12-17,Café americano,Bebidas,49,35,9,1715,1274
+2025-12-17,Latte,Bebidas,22,55,15,1210,880
+2025-12-17,Frappé,Bebidas,10,65,20,650,450
+2025-12-17,Té chai,Bebidas,13,50,12,650,494
+2025-12-17,Pan dulce,Panadería,38,22,8,836,532
+2025-12-17,Croissant,Panadería,11,38,14,418,264
+2025-12-17,Baguette de jamón,Alimentos,12,85,38,1020,564
+2025-12-17,Ensalada,Alimentos,6,95,42,570,318
+2025-12-18,Café americano,Bebidas,39,35,9,1365,1014
+2025-12-18,Latte,Bebidas,23,55,15,1265,920
+2025-12-18,Frappé,Bebidas,21,65,20,1365,945
+2025-12-18,Té chai,Bebidas,5,50,12,250,190
+2025-12-18,Pan dulce,Panadería,29,22,8,638,406
+2025-12-18,Croissant,Panadería,11,38,14,418,264
+2025-12-18,Baguette de jamón,Alimentos,11,85,38,935,517
+2025-12-18,Ensalada,Alimentos,9,95,42,855,477
+2025-12-19,Café americano,Bebidas,47,35,9,1645,1222
+2025-12-19,Latte,Bebidas,11,55,15,605,440
+2025-12-19,Frappé,Bebidas,19,65,20,1235,855
+2025-12-19,Té chai,Bebidas,7,50,12,350,266
+2025-12-19,Pan dulce,Panadería,36,22,8,792,504
+2025-12-19,Croissant,Panadería,13,38,14,494,312
+2025-12-19,Baguette de jamón,Alimentos,10,85,38,850,470
+2025-12-19,Ensalada,Alimentos,2,95,42,190,106
+2025-12-20,Café americano,Bebidas,57,35,9,1995,1482
+2025-12-20,Latte,Bebidas,47,55,15,2585,1880
+2025-12-20,Frappé,Bebidas,24,65,20,1560,1080
+2025-12-20,Té chai,Bebidas,6,50,12,300,228
+2025-12-20,Pan dulce,Panadería,49,22,8,1078,686
+2025-12-20,Croissant,Panadería,24,38,14,912,576
+2025-12-20,Baguette de jamón,Alimentos,10,85,38,850,470
+2025-12-20,Ensalada,Alimentos,6,95,42,570,318
+2025-12-21,Café americano,Bebidas,51,35,9,1785,1326
+2025-12-21,Latte,Bebidas,40,55,15,2200,1600
+2025-12-21,Frappé,Bebidas,17,65,20,1105,765
+2025-12-21,Té chai,Bebidas,8,50,12,400,304
+2025-12-21,Pan dulce,Panadería,38,22,8,836,532
+2025-12-21,Croissant,Panadería,25,38,14,950,600
+2025-12-21,Baguette de jamón,Alimentos,7,85,38,595,329
+2025-12-21,Ensalada,Alimentos,12,95,42,1140,636
+2025-12-22,Café americano,Bebidas,36,35,9,1260,936
+2025-12-22,Latte,Bebidas,29,55,15,1595,1160
+2025-12-22,Frappé,Bebidas,17,65,20,1105,765
+2025-12-22,Té chai,Bebidas,16,50,12,800,608
+2025-12-22,Pan dulce,Panadería,32,22,8,704,448
+2025-12-22,Croissant,Panadería,17,38,14,646,408
+2025-12-22,Baguette de jamón,Alimentos,14,85,38,1190,658
+2025-12-22,Ensalada,Alimentos,4,95,42,380,212
+2025-12-23,Café americano,Bebidas,44,35,9,1540,1144
+2025-12-23,Latte,Bebidas,23,55,15,1265,920
+2025-12-23,Frappé,Bebidas,21,65,20,1365,945
+2025-12-23,Té chai,Bebidas,11,50,12,550,418
+2025-12-23,Pan dulce,Panadería,33,22,8,726,462
+2025-12-23,Croissant,Panadería,17,38,14,646,408
+2025-12-23,Baguette de jamón,Alimentos,13,85,38,1105,611
+2025-12-23,Ensalada,Alimentos,4,95,42,380,212
+2025-12-24,Café americano,Bebidas,46,35,9,1610,1196
+2025-12-24,Latte,Bebidas,35,55,15,1925,1400
+2025-12-24,Frappé,Bebidas,19,65,20,1235,855
+2025-12-24,Té chai,Bebidas,10,50,12,500,380
+2025-12-24,Pan dulce,Panadería,42,22,8,924,588
+2025-12-24,Croissant,Panadería,17,38,14,646,408
+2025-12-24,Baguette de jamón,Alimentos,11,85,38,935,517
+2025-12-24,Ensalada,Alimentos,8,95,42,760,424
+2025-12-25,Café americano,Bebidas,36,35,9,1260,936
+2025-12-25,Latte,Bebidas,35,55,15,1925,1400
+2025-12-25,Frappé,Bebidas,18,65,20,1170,810
+2025-12-25,Té chai,Bebidas,12,50,12,600,456
+2025-12-25,Pan dulce,Panadería,38,22,8,836,532
+2025-12-25,Croissant,Panadería,17,38,14,646,408
+2025-12-25,Baguette de jamón,Alimentos,12,85,38,1020,564
+2025-12-25,Ensalada,Alimentos,3,95,42,285,159
+2025-12-26,Café americano,Bebidas,38,35,9,1330,988
+2025-12-26,Latte,Bebidas,46,55,15,2530,1840
+2025-12-26,Frappé,Bebidas,20,65,20,1300,900
+2025-12-26,Té chai,Bebidas,9,50,12,450,342
+2025-12-26,Pan dulce,Panadería,50,22,8,1100,700
+2025-12-26,Croissant,Panadería,19,38,14,722,456
+2025-12-26,Baguette de jamón,Alimentos,17,85,38,1445,799
+2025-12-26,Ensalada,Alimentos,5,95,42,475,265
+2025-12-27,Café americano,Bebidas,55,35,9,1925,1430
+2025-12-27,Latte,Bebidas,39,55,15,2145,1560
+2025-12-27,Frappé,Bebidas,23,65,20,1495,1035
+2025-12-27,Té chai,Bebidas,24,50,12,1200,912
+2025-12-27,Pan dulce,Panadería,40,22,8,880,560
+2025-12-27,Croissant,Panadería,34,38,14,1292,816
+2025-12-27,Baguette de jamón,Alimentos,21,85,38,1785,987
+2025-12-27,Ensalada,Alimentos,15,95,42,1425,795
+2025-12-28,Café americano,Bebidas,42,35,9,1470,1092
+2025-12-28,Latte,Bebidas,43,55,15,2365,1720
+2025-12-28,Frappé,Bebidas,33,65,20,2145,1485
+2025-12-28,Té chai,Bebidas,4,50,12,200,152
+2025-12-28,Pan dulce,Panadería,41,22,8,902,574
+2025-12-28,Croissant,Panadería,18,38,14,684,432
+2025-12-28,Baguette de jamón,Alimentos,11,85,38,935,517
+2025-12-28,Ensalada,Alimentos,11,95,42,1045,583
+2025-12-29,Café americano,Bebidas,34,35,9,1190,884
+2025-12-29,Latte,Bebidas,39,55,15,2145,1560
+2025-12-29,Frappé,Bebidas,22,65,20,1430,990
+2025-12-29,Té chai,Bebidas,7,50,12,350,266
+2025-12-29,Pan dulce,Panadería,38,22,8,836,532
+2025-12-29,Croissant,Panadería,15,38,14,570,360
+2025-12-29,Baguette de jamón,Alimentos,14,85,38,1190,658
+2025-12-29,Ensalada,Alimentos,6,95,42,570,318
+2025-12-30,Café americano,Bebidas,40,35,9,1400,1040
+2025-12-30,Latte,Bebidas,18,55,15,990,720
+2025-12-30,Frappé,Bebidas,14,65,20,910,630
+2025-12-30,Té chai,Bebidas,10,50,12,500,380
+2025-12-30,Pan dulce,Panadería,35,22,8,770,490
+2025-12-30,Croissant,Panadería,20,38,14,760,480
+2025-12-30,Baguette de jamón,Alimentos,15,85,38,1275,705
+2025-12-30,Ensalada,Alimentos,11,95,42,1045,583
+2025-12-31,Café americano,Bebidas,39,35,9,1365,1014
+2025-12-31,Latte,Bebidas,32,55,15,1760,1280
+2025-12-31,Frappé,Bebidas,14,65,20,910,630
+2025-12-31,Té chai,Bebidas,8,50,12,400,304
+2025-12-31,Pan dulce,Panadería,49,22,8,1078,686
+2025-12-31,Croissant,Panadería,12,38,14,456,288
+2025-12-31,Baguette de jamón,Alimentos,12,85,38,1020,564
+2025-12-31,Ensalada,Alimentos,5,95,42,475,265
+2026-01-01,Café americano,Bebidas,35,35,9,1225,910
+2026-01-01,Latte,Bebidas,21,55,15,1155,840
+2026-01-01,Frappé,Bebidas,21,65,20,1365,945
+2026-01-01,Té chai,Bebidas,10,50,12,500,380
+2026-01-01,Pan dulce,Panadería,34,22,8,748,476
+2026-01-01,Croissant,Panadería,13,38,14,494,312
+2026-01-01,Baguette de jamón,Alimentos,8,85,38,680,376
+2026-01-01,Ensalada,Alimentos,5,95,42,475,265
+2026-01-02,Café americano,Bebidas,39,35,9,1365,1014
+2026-01-02,Latte,Bebidas,26,55,15,1430,1040
+2026-01-02,Frappé,Bebidas,18,65,20,1170,810
+2026-01-02,Té chai,Bebidas,10,50,12,500,380
+2026-01-02,Pan dulce,Panadería,35,22,8,770,490
+2026-01-02,Croissant,Panadería,17,38,14,646,408
+2026-01-02,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-01-02,Ensalada,Alimentos,9,95,42,855,477
+2026-01-03,Café americano,Bebidas,69,35,9,2415,1794
+2026-01-03,Latte,Bebidas,39,55,15,2145,1560
+2026-01-03,Frappé,Bebidas,19,65,20,1235,855
+2026-01-03,Té chai,Bebidas,12,50,12,600,456
+2026-01-03,Pan dulce,Panadería,51,22,8,1122,714
+2026-01-03,Croissant,Panadería,16,38,14,608,384
+2026-01-03,Baguette de jamón,Alimentos,20,85,38,1700,940
+2026-01-03,Ensalada,Alimentos,10,95,42,950,530
+2026-01-04,Café americano,Bebidas,47,35,9,1645,1222
+2026-01-04,Latte,Bebidas,44,55,15,2420,1760
+2026-01-04,Frappé,Bebidas,23,65,20,1495,1035
+2026-01-04,Té chai,Bebidas,12,50,12,600,456
+2026-01-04,Pan dulce,Panadería,40,22,8,880,560
+2026-01-04,Croissant,Panadería,21,38,14,798,504
+2026-01-04,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-01-04,Ensalada,Alimentos,9,95,42,855,477
+2026-01-05,Café americano,Bebidas,33,35,9,1155,858
+2026-01-05,Latte,Bebidas,24,55,15,1320,960
+2026-01-05,Frappé,Bebidas,15,65,20,975,675
+2026-01-05,Té chai,Bebidas,7,50,12,350,266
+2026-01-05,Pan dulce,Panadería,47,22,8,1034,658
+2026-01-05,Croissant,Panadería,15,38,14,570,360
+2026-01-05,Baguette de jamón,Alimentos,8,85,38,680,376
+2026-01-05,Ensalada,Alimentos,6,95,42,570,318
+2026-01-06,Café americano,Bebidas,48,35,9,1680,1248
+2026-01-06,Latte,Bebidas,30,55,15,1650,1200
+2026-01-06,Frappé,Bebidas,26,65,20,1690,1170
+2026-01-06,Té chai,Bebidas,9,50,12,450,342
+2026-01-06,Pan dulce,Panadería,35,22,8,770,490
+2026-01-06,Croissant,Panadería,20,38,14,760,480
+2026-01-06,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-01-06,Ensalada,Alimentos,7,95,42,665,371
+2026-01-07,Café americano,Bebidas,45,35,9,1575,1170
+2026-01-07,Latte,Bebidas,28,55,15,1540,1120
+2026-01-07,Frappé,Bebidas,20,65,20,1300,900
+2026-01-07,Té chai,Bebidas,9,50,12,450,342
+2026-01-07,Pan dulce,Panadería,31,22,8,682,434
+2026-01-07,Croissant,Panadería,22,38,14,836,528
+2026-01-07,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-01-07,Ensalada,Alimentos,4,95,42,380,212
+2026-01-08,Café americano,Bebidas,44,35,9,1540,1144
+2026-01-08,Latte,Bebidas,28,55,15,1540,1120
+2026-01-08,Frappé,Bebidas,16,65,20,1040,720
+2026-01-08,Té chai,Bebidas,17,50,12,850,646
+2026-01-08,Pan dulce,Panadería,40,22,8,880,560
+2026-01-08,Croissant,Panadería,21,38,14,798,504
+2026-01-08,Baguette de jamón,Alimentos,17,85,38,1445,799
+2026-01-08,Ensalada,Alimentos,4,95,42,380,212
+2026-01-09,Café americano,Bebidas,42,35,9,1470,1092
+2026-01-09,Latte,Bebidas,28,55,15,1540,1120
+2026-01-09,Frappé,Bebidas,17,65,20,1105,765
+2026-01-09,Té chai,Bebidas,13,50,12,650,494
+2026-01-09,Pan dulce,Panadería,36,22,8,792,504
+2026-01-09,Croissant,Panadería,23,38,14,874,552
+2026-01-09,Baguette de jamón,Alimentos,8,85,38,680,376
+2026-01-09,Ensalada,Alimentos,2,95,42,190,106
+2026-01-10,Café americano,Bebidas,56,35,9,1960,1456
+2026-01-10,Latte,Bebidas,40,55,15,2200,1600
+2026-01-10,Frappé,Bebidas,26,65,20,1690,1170
+2026-01-10,Té chai,Bebidas,16,50,12,800,608
+2026-01-10,Pan dulce,Panadería,44,22,8,968,616
+2026-01-10,Croissant,Panadería,18,38,14,684,432
+2026-01-10,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-01-10,Ensalada,Alimentos,9,95,42,855,477
+2026-01-11,Café americano,Bebidas,55,35,9,1925,1430
+2026-01-11,Latte,Bebidas,39,55,15,2145,1560
+2026-01-11,Frappé,Bebidas,26,65,20,1690,1170
+2026-01-11,Té chai,Bebidas,9,50,12,450,342
+2026-01-11,Pan dulce,Panadería,51,22,8,1122,714
+2026-01-11,Croissant,Panadería,13,38,14,494,312
+2026-01-11,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-01-11,Ensalada,Alimentos,12,95,42,1140,636
+2026-01-12,Café americano,Bebidas,42,35,9,1470,1092
+2026-01-12,Latte,Bebidas,18,55,15,990,720
+2026-01-12,Frappé,Bebidas,18,65,20,1170,810
+2026-01-12,Té chai,Bebidas,10,50,12,500,380
+2026-01-12,Pan dulce,Panadería,50,22,8,1100,700
+2026-01-12,Croissant,Panadería,12,38,14,456,288
+2026-01-12,Baguette de jamón,Alimentos,6,85,38,510,282
+2026-01-12,Ensalada,Alimentos,5,95,42,475,265
+2026-01-13,Café americano,Bebidas,53,35,9,1855,1378
+2026-01-13,Latte,Bebidas,30,55,15,1650,1200
+2026-01-13,Frappé,Bebidas,20,65,20,1300,900
+2026-01-13,Té chai,Bebidas,13,50,12,650,494
+2026-01-13,Pan dulce,Panadería,44,22,8,968,616
+2026-01-13,Croissant,Panadería,13,38,14,494,312
+2026-01-13,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-01-13,Ensalada,Alimentos,14,95,42,1330,742
+2026-01-14,Café americano,Bebidas,35,35,9,1225,910
+2026-01-14,Latte,Bebidas,29,55,15,1595,1160
+2026-01-14,Frappé,Bebidas,18,65,20,1170,810
+2026-01-14,Té chai,Bebidas,9,50,12,450,342
+2026-01-14,Pan dulce,Panadería,32,22,8,704,448
+2026-01-14,Croissant,Panadería,11,38,14,418,264
+2026-01-14,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-01-14,Ensalada,Alimentos,3,95,42,285,159
+2026-01-15,Café americano,Bebidas,36,35,9,1260,936
+2026-01-15,Latte,Bebidas,30,55,15,1650,1200
+2026-01-15,Frappé,Bebidas,10,65,20,650,450
+2026-01-15,Té chai,Bebidas,11,50,12,550,418
+2026-01-15,Pan dulce,Panadería,42,22,8,924,588
+2026-01-15,Croissant,Panadería,17,38,14,646,408
+2026-01-15,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-01-15,Ensalada,Alimentos,3,95,42,285,159
+2026-01-16,Café americano,Bebidas,50,35,9,1750,1300
+2026-01-16,Latte,Bebidas,22,55,15,1210,880
+2026-01-16,Frappé,Bebidas,20,65,20,1300,900
+2026-01-16,Té chai,Bebidas,10,50,12,500,380
+2026-01-16,Pan dulce,Panadería,35,22,8,770,490
+2026-01-16,Croissant,Panadería,12,38,14,456,288
+2026-01-16,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-01-16,Ensalada,Alimentos,4,95,42,380,212
+2026-01-17,Café americano,Bebidas,61,35,9,2135,1586
+2026-01-17,Latte,Bebidas,28,55,15,1540,1120
+2026-01-17,Frappé,Bebidas,26,65,20,1690,1170
+2026-01-17,Té chai,Bebidas,5,50,12,250,190
+2026-01-17,Pan dulce,Panadería,46,22,8,1012,644
+2026-01-17,Croissant,Panadería,30,38,14,1140,720
+2026-01-17,Baguette de jamón,Alimentos,24,85,38,2040,1128
+2026-01-17,Ensalada,Alimentos,8,95,42,760,424
+2026-01-18,Café americano,Bebidas,63,35,9,2205,1638
+2026-01-18,Latte,Bebidas,40,55,15,2200,1600
+2026-01-18,Frappé,Bebidas,25,65,20,1625,1125
+2026-01-18,Té chai,Bebidas,16,50,12,800,608
+2026-01-18,Pan dulce,Panadería,52,22,8,1144,728
+2026-01-18,Croissant,Panadería,21,38,14,798,504
+2026-01-18,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-01-18,Ensalada,Alimentos,9,95,42,855,477
+2026-01-19,Café americano,Bebidas,42,35,9,1470,1092
+2026-01-19,Latte,Bebidas,24,55,15,1320,960
+2026-01-19,Frappé,Bebidas,11,65,20,715,495
+2026-01-19,Té chai,Bebidas,8,50,12,400,304
+2026-01-19,Pan dulce,Panadería,35,22,8,770,490
+2026-01-19,Croissant,Panadería,13,38,14,494,312
+2026-01-19,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-01-19,Ensalada,Alimentos,7,95,42,665,371
+2026-01-20,Café americano,Bebidas,32,35,9,1120,832
+2026-01-20,Latte,Bebidas,16,55,15,880,640
+2026-01-20,Frappé,Bebidas,13,65,20,845,585
+2026-01-20,Té chai,Bebidas,9,50,12,450,342
+2026-01-20,Pan dulce,Panadería,31,22,8,682,434
+2026-01-20,Croissant,Panadería,17,38,14,646,408
+2026-01-20,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-01-20,Ensalada,Alimentos,2,95,42,190,106
+2026-01-21,Café americano,Bebidas,38,35,9,1330,988
+2026-01-21,Latte,Bebidas,26,55,15,1430,1040
+2026-01-21,Frappé,Bebidas,19,65,20,1235,855
+2026-01-21,Té chai,Bebidas,10,50,12,500,380
+2026-01-21,Pan dulce,Panadería,34,22,8,748,476
+2026-01-21,Croissant,Panadería,19,38,14,722,456
+2026-01-21,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-01-21,Ensalada,Alimentos,5,95,42,475,265
+2026-01-22,Café americano,Bebidas,47,35,9,1645,1222
+2026-01-22,Latte,Bebidas,28,55,15,1540,1120
+2026-01-22,Frappé,Bebidas,15,65,20,975,675
+2026-01-22,Té chai,Bebidas,5,50,12,250,190
+2026-01-22,Pan dulce,Panadería,46,22,8,1012,644
+2026-01-22,Croissant,Panadería,28,38,14,1064,672
+2026-01-22,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-01-22,Ensalada,Alimentos,7,95,42,665,371
+2026-01-23,Café americano,Bebidas,34,35,9,1190,884
+2026-01-23,Latte,Bebidas,22,55,15,1210,880
+2026-01-23,Frappé,Bebidas,15,65,20,975,675
+2026-01-23,Té chai,Bebidas,8,50,12,400,304
+2026-01-23,Pan dulce,Panadería,34,22,8,748,476
+2026-01-23,Croissant,Panadería,21,38,14,798,504
+2026-01-23,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-01-23,Ensalada,Alimentos,3,95,42,285,159
+2026-01-24,Café americano,Bebidas,48,35,9,1680,1248
+2026-01-24,Latte,Bebidas,30,55,15,1650,1200
+2026-01-24,Frappé,Bebidas,34,65,20,2210,1530
+2026-01-24,Té chai,Bebidas,16,50,12,800,608
+2026-01-24,Pan dulce,Panadería,39,22,8,858,546
+2026-01-24,Croissant,Panadería,22,38,14,836,528
+2026-01-24,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-01-24,Ensalada,Alimentos,4,95,42,380,212
+2026-01-25,Café americano,Bebidas,49,35,9,1715,1274
+2026-01-25,Latte,Bebidas,34,55,15,1870,1360
+2026-01-25,Frappé,Bebidas,22,65,20,1430,990
+2026-01-25,Té chai,Bebidas,12,50,12,600,456
+2026-01-25,Pan dulce,Panadería,36,22,8,792,504
+2026-01-25,Croissant,Panadería,17,38,14,646,408
+2026-01-25,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-01-25,Ensalada,Alimentos,13,95,42,1235,689
+2026-01-26,Café americano,Bebidas,43,35,9,1505,1118
+2026-01-26,Latte,Bebidas,32,55,15,1760,1280
+2026-01-26,Frappé,Bebidas,19,65,20,1235,855
+2026-01-26,Té chai,Bebidas,5,50,12,250,190
+2026-01-26,Pan dulce,Panadería,33,22,8,726,462
+2026-01-26,Croissant,Panadería,15,38,14,570,360
+2026-01-26,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-01-26,Ensalada,Alimentos,7,95,42,665,371
+2026-01-27,Café americano,Bebidas,40,35,9,1400,1040
+2026-01-27,Latte,Bebidas,26,55,15,1430,1040
+2026-01-27,Frappé,Bebidas,17,65,20,1105,765
+2026-01-27,Té chai,Bebidas,14,50,12,700,532
+2026-01-27,Pan dulce,Panadería,35,22,8,770,490
+2026-01-27,Croissant,Panadería,20,38,14,760,480
+2026-01-27,Baguette de jamón,Alimentos,7,85,38,595,329
+2026-01-27,Ensalada,Alimentos,4,95,42,380,212
+2026-01-28,Café americano,Bebidas,40,35,9,1400,1040
+2026-01-28,Latte,Bebidas,31,55,15,1705,1240
+2026-01-28,Frappé,Bebidas,26,65,20,1690,1170
+2026-01-28,Té chai,Bebidas,7,50,12,350,266
+2026-01-28,Pan dulce,Panadería,36,22,8,792,504
+2026-01-28,Croissant,Panadería,15,38,14,570,360
+2026-01-28,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-01-28,Ensalada,Alimentos,6,95,42,570,318
+2026-01-29,Café americano,Bebidas,37,35,9,1295,962
+2026-01-29,Latte,Bebidas,27,55,15,1485,1080
+2026-01-29,Frappé,Bebidas,24,65,20,1560,1080
+2026-01-29,Té chai,Bebidas,12,50,12,600,456
+2026-01-29,Pan dulce,Panadería,32,22,8,704,448
+2026-01-29,Croissant,Panadería,11,38,14,418,264
+2026-01-29,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-01-29,Ensalada,Alimentos,3,95,42,285,159
+2026-01-30,Café americano,Bebidas,38,35,9,1330,988
+2026-01-30,Latte,Bebidas,24,55,15,1320,960
+2026-01-30,Frappé,Bebidas,16,65,20,1040,720
+2026-01-30,Té chai,Bebidas,10,50,12,500,380
+2026-01-30,Pan dulce,Panadería,33,22,8,726,462
+2026-01-30,Croissant,Panadería,27,38,14,1026,648
+2026-01-30,Baguette de jamón,Alimentos,5,85,38,425,235
+2026-01-30,Ensalada,Alimentos,5,95,42,475,265
+2026-01-31,Café americano,Bebidas,60,35,9,2100,1560
+2026-01-31,Latte,Bebidas,40,55,15,2200,1600
+2026-01-31,Frappé,Bebidas,31,65,20,2015,1395
+2026-01-31,Té chai,Bebidas,14,50,12,700,532
+2026-01-31,Pan dulce,Panadería,56,22,8,1232,784
+2026-01-31,Croissant,Panadería,20,38,14,760,480
+2026-01-31,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-01-31,Ensalada,Alimentos,9,95,42,855,477
+2026-02-01,Café americano,Bebidas,49,35,9,1715,1274
+2026-02-01,Latte,Bebidas,42,55,15,2310,1680
+2026-02-01,Frappé,Bebidas,35,65,20,2275,1575
+2026-02-01,Té chai,Bebidas,13,50,12,650,494
+2026-02-01,Pan dulce,Panadería,46,22,8,1012,644
+2026-02-01,Croissant,Panadería,22,38,14,836,528
+2026-02-01,Baguette de jamón,Alimentos,17,85,38,1445,799
+2026-02-01,Ensalada,Alimentos,6,95,42,570,318
+2026-02-02,Café americano,Bebidas,45,35,9,1575,1170
+2026-02-02,Latte,Bebidas,37,55,15,2035,1480
+2026-02-02,Frappé,Bebidas,10,65,20,650,450
+2026-02-02,Té chai,Bebidas,4,50,12,200,152
+2026-02-02,Pan dulce,Panadería,29,22,8,638,406
+2026-02-02,Croissant,Panadería,16,38,14,608,384
+2026-02-02,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-02-02,Ensalada,Alimentos,6,95,42,570,318
+2026-02-03,Café americano,Bebidas,33,35,9,1155,858
+2026-02-03,Latte,Bebidas,32,55,15,1760,1280
+2026-02-03,Frappé,Bebidas,21,65,20,1365,945
+2026-02-03,Té chai,Bebidas,5,50,12,250,190
+2026-02-03,Pan dulce,Panadería,30,22,8,660,420
+2026-02-03,Croissant,Panadería,15,38,14,570,360
+2026-02-03,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-02-03,Ensalada,Alimentos,6,95,42,570,318
+2026-02-04,Café americano,Bebidas,43,35,9,1505,1118
+2026-02-04,Latte,Bebidas,27,55,15,1485,1080
+2026-02-04,Frappé,Bebidas,18,65,20,1170,810
+2026-02-04,Té chai,Bebidas,8,50,12,400,304
+2026-02-04,Pan dulce,Panadería,30,22,8,660,420
+2026-02-04,Croissant,Panadería,17,38,14,646,408
+2026-02-04,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-02-04,Ensalada,Alimentos,1,95,42,95,53
+2026-02-05,Café americano,Bebidas,28,35,9,980,728
+2026-02-05,Latte,Bebidas,32,55,15,1760,1280
+2026-02-05,Frappé,Bebidas,14,65,20,910,630
+2026-02-05,Té chai,Bebidas,10,50,12,500,380
+2026-02-05,Pan dulce,Panadería,30,22,8,660,420
+2026-02-05,Croissant,Panadería,13,38,14,494,312
+2026-02-05,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-02-05,Ensalada,Alimentos,6,95,42,570,318
+2026-02-06,Café americano,Bebidas,31,35,9,1085,806
+2026-02-06,Latte,Bebidas,32,55,15,1760,1280
+2026-02-06,Frappé,Bebidas,24,65,20,1560,1080
+2026-02-06,Té chai,Bebidas,11,50,12,550,418
+2026-02-06,Pan dulce,Panadería,41,22,8,902,574
+2026-02-06,Croissant,Panadería,17,38,14,646,408
+2026-02-06,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-02-06,Ensalada,Alimentos,7,95,42,665,371
+2026-02-07,Café americano,Bebidas,37,35,9,1295,962
+2026-02-07,Latte,Bebidas,39,55,15,2145,1560
+2026-02-07,Frappé,Bebidas,27,65,20,1755,1215
+2026-02-07,Té chai,Bebidas,15,50,12,750,570
+2026-02-07,Pan dulce,Panadería,50,22,8,1100,700
+2026-02-07,Croissant,Panadería,23,38,14,874,552
+2026-02-07,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-02-07,Ensalada,Alimentos,10,95,42,950,530
+2026-02-08,Café americano,Bebidas,63,35,9,2205,1638
+2026-02-08,Latte,Bebidas,38,55,15,2090,1520
+2026-02-08,Frappé,Bebidas,13,65,20,845,585
+2026-02-08,Té chai,Bebidas,10,50,12,500,380
+2026-02-08,Pan dulce,Panadería,62,22,8,1364,868
+2026-02-08,Croissant,Panadería,18,38,14,684,432
+2026-02-08,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-02-08,Ensalada,Alimentos,8,95,42,760,424
+2026-02-09,Café americano,Bebidas,49,35,9,1715,1274
+2026-02-09,Latte,Bebidas,29,55,15,1595,1160
+2026-02-09,Frappé,Bebidas,22,65,20,1430,990
+2026-02-09,Té chai,Bebidas,8,50,12,400,304
+2026-02-09,Pan dulce,Panadería,35,22,8,770,490
+2026-02-09,Croissant,Panadería,15,38,14,570,360
+2026-02-09,Baguette de jamón,Alimentos,7,85,38,595,329
+2026-02-09,Ensalada,Alimentos,5,95,42,475,265
+2026-02-10,Café americano,Bebidas,33,35,9,1155,858
+2026-02-10,Latte,Bebidas,26,55,15,1430,1040
+2026-02-10,Frappé,Bebidas,25,65,20,1625,1125
+2026-02-10,Té chai,Bebidas,13,50,12,650,494
+2026-02-10,Pan dulce,Panadería,37,22,8,814,518
+2026-02-10,Croissant,Panadería,18,38,14,684,432
+2026-02-10,Baguette de jamón,Alimentos,20,85,38,1700,940
+2026-02-10,Ensalada,Alimentos,3,95,42,285,159
+2026-02-11,Café americano,Bebidas,40,35,9,1400,1040
+2026-02-11,Latte,Bebidas,25,55,15,1375,1000
+2026-02-11,Frappé,Bebidas,18,65,20,1170,810
+2026-02-11,Té chai,Bebidas,19,50,12,950,722
+2026-02-11,Pan dulce,Panadería,32,22,8,704,448
+2026-02-11,Croissant,Panadería,16,38,14,608,384
+2026-02-11,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-02-11,Ensalada,Alimentos,3,95,42,285,159
+2026-02-12,Café americano,Bebidas,42,35,9,1470,1092
+2026-02-12,Latte,Bebidas,32,55,15,1760,1280
+2026-02-12,Frappé,Bebidas,19,65,20,1235,855
+2026-02-12,Té chai,Bebidas,2,50,12,100,76
+2026-02-12,Pan dulce,Panadería,36,22,8,792,504
+2026-02-12,Croissant,Panadería,18,38,14,684,432
+2026-02-12,Baguette de jamón,Alimentos,6,85,38,510,282
+2026-02-12,Ensalada,Alimentos,1,95,42,95,53
+2026-02-13,Café americano,Bebidas,37,35,9,1295,962
+2026-02-13,Latte,Bebidas,27,55,15,1485,1080
+2026-02-13,Frappé,Bebidas,20,65,20,1300,900
+2026-02-13,Té chai,Bebidas,8,50,12,400,304
+2026-02-13,Pan dulce,Panadería,25,22,8,550,350
+2026-02-13,Croissant,Panadería,15,38,14,570,360
+2026-02-13,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-02-13,Ensalada,Alimentos,3,95,42,285,159
+2026-02-14,Café americano,Bebidas,58,35,9,2030,1508
+2026-02-14,Latte,Bebidas,46,55,15,2530,1840
+2026-02-14,Frappé,Bebidas,24,65,20,1560,1080
+2026-02-14,Té chai,Bebidas,11,50,12,550,418
+2026-02-14,Pan dulce,Panadería,49,22,8,1078,686
+2026-02-14,Croissant,Panadería,22,38,14,836,528
+2026-02-14,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-02-14,Ensalada,Alimentos,9,95,42,855,477
+2026-02-15,Café americano,Bebidas,59,35,9,2065,1534
+2026-02-15,Latte,Bebidas,39,55,15,2145,1560
+2026-02-15,Frappé,Bebidas,21,65,20,1365,945
+2026-02-15,Té chai,Bebidas,15,50,12,750,570
+2026-02-15,Pan dulce,Panadería,54,22,8,1188,756
+2026-02-15,Croissant,Panadería,21,38,14,798,504
+2026-02-15,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-02-15,Ensalada,Alimentos,8,95,42,760,424
+2026-02-16,Café americano,Bebidas,28,35,9,980,728
+2026-02-16,Latte,Bebidas,27,55,15,1485,1080
+2026-02-16,Frappé,Bebidas,17,65,20,1105,765
+2026-02-16,Té chai,Bebidas,10,50,12,500,380
+2026-02-16,Pan dulce,Panadería,35,22,8,770,490
+2026-02-16,Croissant,Panadería,20,38,14,760,480
+2026-02-16,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-02-16,Ensalada,Alimentos,7,95,42,665,371
+2026-02-17,Café americano,Bebidas,40,35,9,1400,1040
+2026-02-17,Latte,Bebidas,26,55,15,1430,1040
+2026-02-17,Frappé,Bebidas,18,65,20,1170,810
+2026-02-17,Té chai,Bebidas,13,50,12,650,494
+2026-02-17,Pan dulce,Panadería,34,22,8,748,476
+2026-02-17,Croissant,Panadería,12,38,14,456,288
+2026-02-17,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-02-17,Ensalada,Alimentos,5,95,42,475,265
+2026-02-18,Café americano,Bebidas,41,35,9,1435,1066
+2026-02-18,Latte,Bebidas,33,55,15,1815,1320
+2026-02-18,Frappé,Bebidas,17,65,20,1105,765
+2026-02-18,Té chai,Bebidas,12,50,12,600,456
+2026-02-18,Pan dulce,Panadería,27,22,8,594,378
+2026-02-18,Croissant,Panadería,22,38,14,836,528
+2026-02-18,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-02-18,Ensalada,Alimentos,6,95,42,570,318
+2026-02-19,Café americano,Bebidas,30,35,9,1050,780
+2026-02-19,Latte,Bebidas,22,55,15,1210,880
+2026-02-19,Frappé,Bebidas,16,65,20,1040,720
+2026-02-19,Té chai,Bebidas,7,50,12,350,266
+2026-02-19,Pan dulce,Panadería,35,22,8,770,490
+2026-02-19,Croissant,Panadería,12,38,14,456,288
+2026-02-19,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-02-19,Ensalada,Alimentos,10,95,42,950,530
+2026-02-20,Café americano,Bebidas,53,35,9,1855,1378
+2026-02-20,Latte,Bebidas,31,55,15,1705,1240
+2026-02-20,Frappé,Bebidas,16,65,20,1040,720
+2026-02-20,Té chai,Bebidas,10,50,12,500,380
+2026-02-20,Pan dulce,Panadería,27,22,8,594,378
+2026-02-20,Croissant,Panadería,10,38,14,380,240
+2026-02-20,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-02-20,Ensalada,Alimentos,10,95,42,950,530
+2026-02-21,Café americano,Bebidas,57,35,9,1995,1482
+2026-02-21,Latte,Bebidas,41,55,15,2255,1640
+2026-02-21,Frappé,Bebidas,17,65,20,1105,765
+2026-02-21,Té chai,Bebidas,11,50,12,550,418
+2026-02-21,Pan dulce,Panadería,40,22,8,880,560
+2026-02-21,Croissant,Panadería,24,38,14,912,576
+2026-02-21,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-02-21,Ensalada,Alimentos,9,95,42,855,477
+2026-02-22,Café americano,Bebidas,61,35,9,2135,1586
+2026-02-22,Latte,Bebidas,32,55,15,1760,1280
+2026-02-22,Frappé,Bebidas,24,65,20,1560,1080
+2026-02-22,Té chai,Bebidas,16,50,12,800,608
+2026-02-22,Pan dulce,Panadería,50,22,8,1100,700
+2026-02-22,Croissant,Panadería,20,38,14,760,480
+2026-02-22,Baguette de jamón,Alimentos,20,85,38,1700,940
+2026-02-22,Ensalada,Alimentos,5,95,42,475,265
+2026-02-23,Café americano,Bebidas,45,35,9,1575,1170
+2026-02-23,Latte,Bebidas,26,55,15,1430,1040
+2026-02-23,Frappé,Bebidas,22,65,20,1430,990
+2026-02-23,Té chai,Bebidas,12,50,12,600,456
+2026-02-23,Pan dulce,Panadería,40,22,8,880,560
+2026-02-23,Croissant,Panadería,15,38,14,570,360
+2026-02-23,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-02-23,Ensalada,Alimentos,5,95,42,475,265
+2026-02-24,Café americano,Bebidas,42,35,9,1470,1092
+2026-02-24,Latte,Bebidas,21,55,15,1155,840
+2026-02-24,Frappé,Bebidas,15,65,20,975,675
+2026-02-24,Té chai,Bebidas,10,50,12,500,380
+2026-02-24,Pan dulce,Panadería,28,22,8,616,392
+2026-02-24,Croissant,Panadería,17,38,14,646,408
+2026-02-24,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-02-24,Ensalada,Alimentos,2,95,42,190,106
+2026-02-25,Café americano,Bebidas,31,35,9,1085,806
+2026-02-25,Latte,Bebidas,23,55,15,1265,920
+2026-02-25,Frappé,Bebidas,17,65,20,1105,765
+2026-02-25,Té chai,Bebidas,16,50,12,800,608
+2026-02-25,Pan dulce,Panadería,36,22,8,792,504
+2026-02-25,Croissant,Panadería,11,38,14,418,264
+2026-02-25,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-02-25,Ensalada,Alimentos,3,95,42,285,159
+2026-02-26,Café americano,Bebidas,43,35,9,1505,1118
+2026-02-26,Latte,Bebidas,29,55,15,1595,1160
+2026-02-26,Frappé,Bebidas,19,65,20,1235,855
+2026-02-26,Té chai,Bebidas,12,50,12,600,456
+2026-02-26,Pan dulce,Panadería,29,22,8,638,406
+2026-02-26,Croissant,Panadería,16,38,14,608,384
+2026-02-26,Baguette de jamón,Alimentos,6,85,38,510,282
+2026-02-26,Ensalada,Alimentos,2,95,42,190,106
+2026-02-27,Café americano,Bebidas,46,35,9,1610,1196
+2026-02-27,Latte,Bebidas,24,55,15,1320,960
+2026-02-27,Frappé,Bebidas,16,65,20,1040,720
+2026-02-27,Té chai,Bebidas,10,50,12,500,380
+2026-02-27,Pan dulce,Panadería,28,22,8,616,392
+2026-02-27,Croissant,Panadería,13,38,14,494,312
+2026-02-27,Baguette de jamón,Alimentos,7,85,38,595,329
+2026-02-27,Ensalada,Alimentos,5,95,42,475,265
+2026-02-28,Café americano,Bebidas,53,35,9,1855,1378
+2026-02-28,Latte,Bebidas,30,55,15,1650,1200
+2026-02-28,Frappé,Bebidas,24,65,20,1560,1080
+2026-02-28,Té chai,Bebidas,15,50,12,750,570
+2026-02-28,Pan dulce,Panadería,49,22,8,1078,686
+2026-02-28,Croissant,Panadería,14,38,14,532,336
+2026-02-28,Baguette de jamón,Alimentos,8,85,38,680,376
+2026-02-28,Ensalada,Alimentos,8,95,42,760,424
+2026-03-01,Café americano,Bebidas,53,35,9,1855,1378
+2026-03-01,Latte,Bebidas,39,55,15,2145,1560
+2026-03-01,Frappé,Bebidas,28,65,20,1820,1260
+2026-03-01,Té chai,Bebidas,17,50,12,850,646
+2026-03-01,Pan dulce,Panadería,37,22,8,814,518
+2026-03-01,Croissant,Panadería,25,38,14,950,600
+2026-03-01,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-03-01,Ensalada,Alimentos,9,95,42,855,477
+2026-03-02,Café americano,Bebidas,32,35,9,1120,832
+2026-03-02,Latte,Bebidas,35,55,15,1925,1400
+2026-03-02,Frappé,Bebidas,16,65,20,1040,720
+2026-03-02,Té chai,Bebidas,4,50,12,200,152
+2026-03-02,Pan dulce,Panadería,39,22,8,858,546
+2026-03-02,Croissant,Panadería,18,38,14,684,432
+2026-03-02,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-03-02,Ensalada,Alimentos,8,95,42,760,424
+2026-03-03,Café americano,Bebidas,43,35,9,1505,1118
+2026-03-03,Latte,Bebidas,30,55,15,1650,1200
+2026-03-03,Frappé,Bebidas,19,65,20,1235,855
+2026-03-03,Té chai,Bebidas,7,50,12,350,266
+2026-03-03,Pan dulce,Panadería,37,22,8,814,518
+2026-03-03,Croissant,Panadería,13,38,14,494,312
+2026-03-03,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-03-03,Ensalada,Alimentos,4,95,42,380,212
+2026-03-04,Café americano,Bebidas,44,35,9,1540,1144
+2026-03-04,Latte,Bebidas,36,55,15,1980,1440
+2026-03-04,Frappé,Bebidas,19,65,20,1235,855
+2026-03-04,Té chai,Bebidas,8,50,12,400,304
+2026-03-04,Pan dulce,Panadería,27,22,8,594,378
+2026-03-04,Croissant,Panadería,14,38,14,532,336
+2026-03-04,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-03-04,Ensalada,Alimentos,7,95,42,665,371
+2026-03-05,Café americano,Bebidas,38,35,9,1330,988
+2026-03-05,Latte,Bebidas,32,55,15,1760,1280
+2026-03-05,Frappé,Bebidas,20,65,20,1300,900
+2026-03-05,Té chai,Bebidas,11,50,12,550,418
+2026-03-05,Pan dulce,Panadería,47,22,8,1034,658
+2026-03-05,Croissant,Panadería,13,38,14,494,312
+2026-03-05,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-03-05,Ensalada,Alimentos,5,95,42,475,265
+2026-03-06,Café americano,Bebidas,37,35,9,1295,962
+2026-03-06,Latte,Bebidas,27,55,15,1485,1080
+2026-03-06,Frappé,Bebidas,14,65,20,910,630
+2026-03-06,Té chai,Bebidas,6,50,12,300,228
+2026-03-06,Pan dulce,Panadería,47,22,8,1034,658
+2026-03-06,Croissant,Panadería,22,38,14,836,528
+2026-03-06,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-03-06,Ensalada,Alimentos,8,95,42,760,424
+2026-03-07,Café americano,Bebidas,51,35,9,1785,1326
+2026-03-07,Latte,Bebidas,31,55,15,1705,1240
+2026-03-07,Frappé,Bebidas,15,65,20,975,675
+2026-03-07,Té chai,Bebidas,20,50,12,1000,760
+2026-03-07,Pan dulce,Panadería,39,22,8,858,546
+2026-03-07,Croissant,Panadería,23,38,14,874,552
+2026-03-07,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-03-07,Ensalada,Alimentos,9,95,42,855,477
+2026-03-08,Café americano,Bebidas,68,35,9,2380,1768
+2026-03-08,Latte,Bebidas,38,55,15,2090,1520
+2026-03-08,Frappé,Bebidas,14,65,20,910,630
+2026-03-08,Té chai,Bebidas,9,50,12,450,342
+2026-03-08,Pan dulce,Panadería,40,22,8,880,560
+2026-03-08,Croissant,Panadería,22,38,14,836,528
+2026-03-08,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-03-08,Ensalada,Alimentos,10,95,42,950,530
+2026-03-09,Café americano,Bebidas,27,35,9,945,702
+2026-03-09,Latte,Bebidas,20,55,15,1100,800
+2026-03-09,Frappé,Bebidas,19,65,20,1235,855
+2026-03-09,Té chai,Bebidas,12,50,12,600,456
+2026-03-09,Pan dulce,Panadería,32,22,8,704,448
+2026-03-09,Croissant,Panadería,18,38,14,684,432
+2026-03-09,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-03-09,Ensalada,Alimentos,5,95,42,475,265
+2026-03-10,Café americano,Bebidas,30,35,9,1050,780
+2026-03-10,Latte,Bebidas,24,55,15,1320,960
+2026-03-10,Frappé,Bebidas,16,65,20,1040,720
+2026-03-10,Té chai,Bebidas,8,50,12,400,304
+2026-03-10,Pan dulce,Panadería,36,22,8,792,504
+2026-03-10,Croissant,Panadería,17,38,14,646,408
+2026-03-10,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-03-10,Ensalada,Alimentos,4,95,42,380,212
+2026-03-11,Café americano,Bebidas,29,35,9,1015,754
+2026-03-11,Latte,Bebidas,18,55,15,990,720
+2026-03-11,Frappé,Bebidas,16,65,20,1040,720
+2026-03-11,Té chai,Bebidas,7,50,12,350,266
+2026-03-11,Pan dulce,Panadería,48,22,8,1056,672
+2026-03-11,Croissant,Panadería,26,38,14,988,624
+2026-03-11,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-03-11,Ensalada,Alimentos,7,95,42,665,371
+2026-03-12,Café americano,Bebidas,36,35,9,1260,936
+2026-03-12,Latte,Bebidas,23,55,15,1265,920
+2026-03-12,Frappé,Bebidas,20,65,20,1300,900
+2026-03-12,Té chai,Bebidas,5,50,12,250,190
+2026-03-12,Pan dulce,Panadería,32,22,8,704,448
+2026-03-12,Croissant,Panadería,17,38,14,646,408
+2026-03-12,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-03-12,Ensalada,Alimentos,4,95,42,380,212
+2026-03-13,Café americano,Bebidas,25,35,9,875,650
+2026-03-13,Latte,Bebidas,38,55,15,2090,1520
+2026-03-13,Frappé,Bebidas,19,65,20,1235,855
+2026-03-13,Té chai,Bebidas,5,50,12,250,190
+2026-03-13,Pan dulce,Panadería,32,22,8,704,448
+2026-03-13,Croissant,Panadería,15,38,14,570,360
+2026-03-13,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-03-13,Ensalada,Alimentos,7,95,42,665,371
+2026-03-14,Café americano,Bebidas,48,35,9,1680,1248
+2026-03-14,Latte,Bebidas,35,55,15,1925,1400
+2026-03-14,Frappé,Bebidas,31,65,20,2015,1395
+2026-03-14,Té chai,Bebidas,14,50,12,700,532
+2026-03-14,Pan dulce,Panadería,55,22,8,1210,770
+2026-03-14,Croissant,Panadería,15,38,14,570,360
+2026-03-14,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-03-14,Ensalada,Alimentos,5,95,42,475,265
+2026-03-15,Café americano,Bebidas,50,35,9,1750,1300
+2026-03-15,Latte,Bebidas,35,55,15,1925,1400
+2026-03-15,Frappé,Bebidas,24,65,20,1560,1080
+2026-03-15,Té chai,Bebidas,15,50,12,750,570
+2026-03-15,Pan dulce,Panadería,44,22,8,968,616
+2026-03-15,Croissant,Panadería,23,38,14,874,552
+2026-03-15,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-03-15,Ensalada,Alimentos,6,95,42,570,318
+2026-03-16,Café americano,Bebidas,40,35,9,1400,1040
+2026-03-16,Latte,Bebidas,27,55,15,1485,1080
+2026-03-16,Frappé,Bebidas,15,65,20,975,675
+2026-03-16,Té chai,Bebidas,15,50,12,750,570
+2026-03-16,Pan dulce,Panadería,29,22,8,638,406
+2026-03-16,Croissant,Panadería,15,38,14,570,360
+2026-03-16,Baguette de jamón,Alimentos,23,85,38,1955,1081
+2026-03-16,Ensalada,Alimentos,6,95,42,570,318
+2026-03-17,Café americano,Bebidas,47,35,9,1645,1222
+2026-03-17,Latte,Bebidas,36,55,15,1980,1440
+2026-03-17,Frappé,Bebidas,22,65,20,1430,990
+2026-03-17,Té chai,Bebidas,7,50,12,350,266
+2026-03-17,Pan dulce,Panadería,26,22,8,572,364
+2026-03-17,Croissant,Panadería,11,38,14,418,264
+2026-03-17,Baguette de jamón,Alimentos,5,85,38,425,235
+2026-03-17,Ensalada,Alimentos,6,95,42,570,318
+2026-03-18,Café americano,Bebidas,43,35,9,1505,1118
+2026-03-18,Latte,Bebidas,22,55,15,1210,880
+2026-03-18,Frappé,Bebidas,25,65,20,1625,1125
+2026-03-18,Té chai,Bebidas,11,50,12,550,418
+2026-03-18,Pan dulce,Panadería,24,22,8,528,336
+2026-03-18,Croissant,Panadería,14,38,14,532,336
+2026-03-18,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-03-18,Ensalada,Alimentos,5,95,42,475,265
+2026-03-19,Café americano,Bebidas,37,35,9,1295,962
+2026-03-19,Latte,Bebidas,31,55,15,1705,1240
+2026-03-19,Frappé,Bebidas,26,65,20,1690,1170
+2026-03-19,Té chai,Bebidas,9,50,12,450,342
+2026-03-19,Pan dulce,Panadería,37,22,8,814,518
+2026-03-19,Croissant,Panadería,14,38,14,532,336
+2026-03-19,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-03-19,Ensalada,Alimentos,12,95,42,1140,636
+2026-03-20,Café americano,Bebidas,45,35,9,1575,1170
+2026-03-20,Latte,Bebidas,32,55,15,1760,1280
+2026-03-20,Frappé,Bebidas,18,65,20,1170,810
+2026-03-20,Té chai,Bebidas,11,50,12,550,418
+2026-03-20,Pan dulce,Panadería,41,22,8,902,574
+2026-03-20,Croissant,Panadería,19,38,14,722,456
+2026-03-20,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-03-20,Ensalada,Alimentos,1,95,42,95,53
+2026-03-21,Café americano,Bebidas,57,35,9,1995,1482
+2026-03-21,Latte,Bebidas,39,55,15,2145,1560
+2026-03-21,Frappé,Bebidas,29,65,20,1885,1305
+2026-03-21,Té chai,Bebidas,16,50,12,800,608
+2026-03-21,Pan dulce,Panadería,40,22,8,880,560
+2026-03-21,Croissant,Panadería,25,38,14,950,600
+2026-03-21,Baguette de jamón,Alimentos,21,85,38,1785,987
+2026-03-21,Ensalada,Alimentos,7,95,42,665,371
+2026-03-22,Café americano,Bebidas,46,35,9,1610,1196
+2026-03-22,Latte,Bebidas,44,55,15,2420,1760
+2026-03-22,Frappé,Bebidas,26,65,20,1690,1170
+2026-03-22,Té chai,Bebidas,11,50,12,550,418
+2026-03-22,Pan dulce,Panadería,48,22,8,1056,672
+2026-03-22,Croissant,Panadería,17,38,14,646,408
+2026-03-22,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-03-22,Ensalada,Alimentos,12,95,42,1140,636
+2026-03-23,Café americano,Bebidas,44,35,9,1540,1144
+2026-03-23,Latte,Bebidas,36,55,15,1980,1440
+2026-03-23,Frappé,Bebidas,23,65,20,1495,1035
+2026-03-23,Té chai,Bebidas,14,50,12,700,532
+2026-03-23,Pan dulce,Panadería,40,22,8,880,560
+2026-03-23,Croissant,Panadería,14,38,14,532,336
+2026-03-23,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-03-23,Ensalada,Alimentos,7,95,42,665,371
+2026-03-24,Café americano,Bebidas,50,35,9,1750,1300
+2026-03-24,Latte,Bebidas,26,55,15,1430,1040
+2026-03-24,Frappé,Bebidas,22,65,20,1430,990
+2026-03-24,Té chai,Bebidas,13,50,12,650,494
+2026-03-24,Pan dulce,Panadería,41,22,8,902,574
+2026-03-24,Croissant,Panadería,25,38,14,950,600
+2026-03-24,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-03-24,Ensalada,Alimentos,3,95,42,285,159
+2026-03-25,Café americano,Bebidas,32,35,9,1120,832
+2026-03-25,Latte,Bebidas,23,55,15,1265,920
+2026-03-25,Frappé,Bebidas,20,65,20,1300,900
+2026-03-25,Té chai,Bebidas,11,50,12,550,418
+2026-03-25,Pan dulce,Panadería,33,22,8,726,462
+2026-03-25,Croissant,Panadería,17,38,14,646,408
+2026-03-25,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-03-25,Ensalada,Alimentos,8,95,42,760,424
+2026-03-26,Café americano,Bebidas,38,35,9,1330,988
+2026-03-26,Latte,Bebidas,23,55,15,1265,920
+2026-03-26,Frappé,Bebidas,18,65,20,1170,810
+2026-03-26,Té chai,Bebidas,6,50,12,300,228
+2026-03-26,Pan dulce,Panadería,40,22,8,880,560
+2026-03-26,Croissant,Panadería,15,38,14,570,360
+2026-03-26,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-03-26,Ensalada,Alimentos,4,95,42,380,212
+2026-03-27,Café americano,Bebidas,33,35,9,1155,858
+2026-03-27,Latte,Bebidas,35,55,15,1925,1400
+2026-03-27,Frappé,Bebidas,24,65,20,1560,1080
+2026-03-27,Té chai,Bebidas,7,50,12,350,266
+2026-03-27,Pan dulce,Panadería,29,22,8,638,406
+2026-03-27,Croissant,Panadería,14,38,14,532,336
+2026-03-27,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-03-27,Ensalada,Alimentos,7,95,42,665,371
+2026-03-28,Café americano,Bebidas,59,35,9,2065,1534
+2026-03-28,Latte,Bebidas,36,55,15,1980,1440
+2026-03-28,Frappé,Bebidas,19,65,20,1235,855
+2026-03-28,Té chai,Bebidas,12,50,12,600,456
+2026-03-28,Pan dulce,Panadería,50,22,8,1100,700
+2026-03-28,Croissant,Panadería,14,38,14,532,336
+2026-03-28,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-03-28,Ensalada,Alimentos,3,95,42,285,159
+2026-03-29,Café americano,Bebidas,64,35,9,2240,1664
+2026-03-29,Latte,Bebidas,39,55,15,2145,1560
+2026-03-29,Frappé,Bebidas,14,65,20,910,630
+2026-03-29,Té chai,Bebidas,12,50,12,600,456
+2026-03-29,Pan dulce,Panadería,46,22,8,1012,644
+2026-03-29,Croissant,Panadería,25,38,14,950,600
+2026-03-29,Baguette de jamón,Alimentos,24,85,38,2040,1128
+2026-03-29,Ensalada,Alimentos,16,95,42,1520,848
+2026-03-30,Café americano,Bebidas,44,35,9,1540,1144
+2026-03-30,Latte,Bebidas,27,55,15,1485,1080
+2026-03-30,Frappé,Bebidas,14,65,20,910,630
+2026-03-30,Té chai,Bebidas,10,50,12,500,380
+2026-03-30,Pan dulce,Panadería,39,22,8,858,546
+2026-03-30,Croissant,Panadería,21,38,14,798,504
+2026-03-30,Baguette de jamón,Alimentos,8,85,38,680,376
+2026-03-30,Ensalada,Alimentos,6,95,42,570,318
+2026-03-31,Café americano,Bebidas,51,35,9,1785,1326
+2026-03-31,Latte,Bebidas,19,55,15,1045,760
+2026-03-31,Frappé,Bebidas,18,65,20,1170,810
+2026-03-31,Té chai,Bebidas,12,50,12,600,456
+2026-03-31,Pan dulce,Panadería,38,22,8,836,532
+2026-03-31,Croissant,Panadería,20,38,14,760,480
+2026-03-31,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-03-31,Ensalada,Alimentos,9,95,42,855,477
+2026-04-01,Café americano,Bebidas,37,35,9,1295,962
+2026-04-01,Latte,Bebidas,23,55,15,1265,920
+2026-04-01,Frappé,Bebidas,19,65,20,1235,855
+2026-04-01,Té chai,Bebidas,11,50,12,550,418
+2026-04-01,Pan dulce,Panadería,33,22,8,726,462
+2026-04-01,Croissant,Panadería,14,38,14,532,336
+2026-04-01,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-04-01,Ensalada,Alimentos,5,95,42,475,265
+2026-04-02,Café americano,Bebidas,39,35,9,1365,1014
+2026-04-02,Latte,Bebidas,27,55,15,1485,1080
+2026-04-02,Frappé,Bebidas,20,65,20,1300,900
+2026-04-02,Té chai,Bebidas,13,50,12,650,494
+2026-04-02,Pan dulce,Panadería,36,22,8,792,504
+2026-04-02,Croissant,Panadería,19,38,14,722,456
+2026-04-02,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-04-02,Ensalada,Alimentos,9,95,42,855,477
+2026-04-03,Café americano,Bebidas,46,35,9,1610,1196
+2026-04-03,Latte,Bebidas,31,55,15,1705,1240
+2026-04-03,Frappé,Bebidas,20,65,20,1300,900
+2026-04-03,Té chai,Bebidas,18,50,12,900,684
+2026-04-03,Pan dulce,Panadería,39,22,8,858,546
+2026-04-03,Croissant,Panadería,13,38,14,494,312
+2026-04-03,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-04-03,Ensalada,Alimentos,7,95,42,665,371
+2026-04-04,Café americano,Bebidas,53,35,9,1855,1378
+2026-04-04,Latte,Bebidas,41,55,15,2255,1640
+2026-04-04,Frappé,Bebidas,35,65,20,2275,1575
+2026-04-04,Té chai,Bebidas,14,50,12,700,532
+2026-04-04,Pan dulce,Panadería,50,22,8,1100,700
+2026-04-04,Croissant,Panadería,20,38,14,760,480
+2026-04-04,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-04-04,Ensalada,Alimentos,4,95,42,380,212
+2026-04-05,Café americano,Bebidas,52,35,9,1820,1352
+2026-04-05,Latte,Bebidas,48,55,15,2640,1920
+2026-04-05,Frappé,Bebidas,20,65,20,1300,900
+2026-04-05,Té chai,Bebidas,15,50,12,750,570
+2026-04-05,Pan dulce,Panadería,48,22,8,1056,672
+2026-04-05,Croissant,Panadería,23,38,14,874,552
+2026-04-05,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-04-05,Ensalada,Alimentos,12,95,42,1140,636
+2026-04-06,Café americano,Bebidas,48,35,9,1680,1248
+2026-04-06,Latte,Bebidas,26,55,15,1430,1040
+2026-04-06,Frappé,Bebidas,18,65,20,1170,810
+2026-04-06,Té chai,Bebidas,12,50,12,600,456
+2026-04-06,Pan dulce,Panadería,30,22,8,660,420
+2026-04-06,Croissant,Panadería,14,38,14,532,336
+2026-04-06,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-04-06,Ensalada,Alimentos,7,95,42,665,371
+2026-04-07,Café americano,Bebidas,40,35,9,1400,1040
+2026-04-07,Latte,Bebidas,25,55,15,1375,1000
+2026-04-07,Frappé,Bebidas,18,65,20,1170,810
+2026-04-07,Té chai,Bebidas,4,50,12,200,152
+2026-04-07,Pan dulce,Panadería,29,22,8,638,406
+2026-04-07,Croissant,Panadería,12,38,14,456,288
+2026-04-07,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-04-07,Ensalada,Alimentos,10,95,42,950,530
+2026-04-08,Café americano,Bebidas,38,35,9,1330,988
+2026-04-08,Latte,Bebidas,21,55,15,1155,840
+2026-04-08,Frappé,Bebidas,15,65,20,975,675
+2026-04-08,Té chai,Bebidas,5,50,12,250,190
+2026-04-08,Pan dulce,Panadería,28,22,8,616,392
+2026-04-08,Croissant,Panadería,11,38,14,418,264
+2026-04-08,Baguette de jamón,Alimentos,8,85,38,680,376
+2026-04-08,Ensalada,Alimentos,2,95,42,190,106
+2026-04-09,Café americano,Bebidas,40,35,9,1400,1040
+2026-04-09,Latte,Bebidas,19,55,15,1045,760
+2026-04-09,Frappé,Bebidas,19,65,20,1235,855
+2026-04-09,Té chai,Bebidas,9,50,12,450,342
+2026-04-09,Pan dulce,Panadería,30,22,8,660,420
+2026-04-09,Croissant,Panadería,9,38,14,342,216
+2026-04-09,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-04-09,Ensalada,Alimentos,4,95,42,380,212
+2026-04-10,Café americano,Bebidas,37,35,9,1295,962
+2026-04-10,Latte,Bebidas,24,55,15,1320,960
+2026-04-10,Frappé,Bebidas,13,65,20,845,585
+2026-04-10,Té chai,Bebidas,6,50,12,300,228
+2026-04-10,Pan dulce,Panadería,37,22,8,814,518
+2026-04-10,Croissant,Panadería,17,38,14,646,408
+2026-04-10,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-04-10,Ensalada,Alimentos,9,95,42,855,477
+2026-04-11,Café americano,Bebidas,65,35,9,2275,1690
+2026-04-11,Latte,Bebidas,35,55,15,1925,1400
+2026-04-11,Frappé,Bebidas,25,65,20,1625,1125
+2026-04-11,Té chai,Bebidas,12,50,12,600,456
+2026-04-11,Pan dulce,Panadería,55,22,8,1210,770
+2026-04-11,Croissant,Panadería,27,38,14,1026,648
+2026-04-11,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-04-11,Ensalada,Alimentos,10,95,42,950,530
+2026-04-12,Café americano,Bebidas,52,35,9,1820,1352
+2026-04-12,Latte,Bebidas,31,55,15,1705,1240
+2026-04-12,Frappé,Bebidas,21,65,20,1365,945
+2026-04-12,Té chai,Bebidas,19,50,12,950,722
+2026-04-12,Pan dulce,Panadería,45,22,8,990,630
+2026-04-12,Croissant,Panadería,20,38,14,760,480
+2026-04-12,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-04-12,Ensalada,Alimentos,9,95,42,855,477
+2026-04-13,Café americano,Bebidas,28,35,9,980,728
+2026-04-13,Latte,Bebidas,20,55,15,1100,800
+2026-04-13,Frappé,Bebidas,23,65,20,1495,1035
+2026-04-13,Té chai,Bebidas,7,50,12,350,266
+2026-04-13,Pan dulce,Panadería,37,22,8,814,518
+2026-04-13,Croissant,Panadería,13,38,14,494,312
+2026-04-13,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-04-13,Ensalada,Alimentos,9,95,42,855,477
+2026-04-14,Café americano,Bebidas,45,35,9,1575,1170
+2026-04-14,Latte,Bebidas,29,55,15,1595,1160
+2026-04-14,Frappé,Bebidas,16,65,20,1040,720
+2026-04-14,Té chai,Bebidas,15,50,12,750,570
+2026-04-14,Pan dulce,Panadería,35,22,8,770,490
+2026-04-14,Croissant,Panadería,19,38,14,722,456
+2026-04-14,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-04-14,Ensalada,Alimentos,6,95,42,570,318
+2026-04-15,Café americano,Bebidas,40,35,9,1400,1040
+2026-04-15,Latte,Bebidas,26,55,15,1430,1040
+2026-04-15,Frappé,Bebidas,15,65,20,975,675
+2026-04-15,Té chai,Bebidas,12,50,12,600,456
+2026-04-15,Pan dulce,Panadería,33,22,8,726,462
+2026-04-15,Croissant,Panadería,16,38,14,608,384
+2026-04-15,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-04-15,Ensalada,Alimentos,2,95,42,190,106
+2026-04-16,Café americano,Bebidas,39,35,9,1365,1014
+2026-04-16,Latte,Bebidas,28,55,15,1540,1120
+2026-04-16,Frappé,Bebidas,23,65,20,1495,1035
+2026-04-16,Té chai,Bebidas,11,50,12,550,418
+2026-04-16,Pan dulce,Panadería,36,22,8,792,504
+2026-04-16,Croissant,Panadería,26,38,14,988,624
+2026-04-16,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-04-16,Ensalada,Alimentos,10,95,42,950,530
+2026-04-17,Café americano,Bebidas,32,35,9,1120,832
+2026-04-17,Latte,Bebidas,28,55,15,1540,1120
+2026-04-17,Frappé,Bebidas,21,65,20,1365,945
+2026-04-17,Té chai,Bebidas,14,50,12,700,532
+2026-04-17,Pan dulce,Panadería,35,22,8,770,490
+2026-04-17,Croissant,Panadería,22,38,14,836,528
+2026-04-17,Baguette de jamón,Alimentos,7,85,38,595,329
+2026-04-17,Ensalada,Alimentos,6,95,42,570,318
+2026-04-18,Café americano,Bebidas,53,35,9,1855,1378
+2026-04-18,Latte,Bebidas,41,55,15,2255,1640
+2026-04-18,Frappé,Bebidas,23,65,20,1495,1035
+2026-04-18,Té chai,Bebidas,14,50,12,700,532
+2026-04-18,Pan dulce,Panadería,51,22,8,1122,714
+2026-04-18,Croissant,Panadería,17,38,14,646,408
+2026-04-18,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-04-18,Ensalada,Alimentos,7,95,42,665,371
+2026-04-19,Café americano,Bebidas,59,35,9,2065,1534
+2026-04-19,Latte,Bebidas,26,55,15,1430,1040
+2026-04-19,Frappé,Bebidas,23,65,20,1495,1035
+2026-04-19,Té chai,Bebidas,14,50,12,700,532
+2026-04-19,Pan dulce,Panadería,53,22,8,1166,742
+2026-04-19,Croissant,Panadería,21,38,14,798,504
+2026-04-19,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-04-19,Ensalada,Alimentos,5,95,42,475,265
+2026-04-20,Café americano,Bebidas,33,35,9,1155,858
+2026-04-20,Latte,Bebidas,34,55,15,1870,1360
+2026-04-20,Frappé,Bebidas,28,65,20,1820,1260
+2026-04-20,Té chai,Bebidas,8,50,12,400,304
+2026-04-20,Pan dulce,Panadería,38,22,8,836,532
+2026-04-20,Croissant,Panadería,15,38,14,570,360
+2026-04-20,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-04-20,Ensalada,Alimentos,6,95,42,570,318
+2026-04-21,Café americano,Bebidas,48,35,9,1680,1248
+2026-04-21,Latte,Bebidas,31,55,15,1705,1240
+2026-04-21,Frappé,Bebidas,16,65,20,1040,720
+2026-04-21,Té chai,Bebidas,11,50,12,550,418
+2026-04-21,Pan dulce,Panadería,24,22,8,528,336
+2026-04-21,Croissant,Panadería,17,38,14,646,408
+2026-04-21,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-04-21,Ensalada,Alimentos,7,95,42,665,371
+2026-04-22,Café americano,Bebidas,31,35,9,1085,806
+2026-04-22,Latte,Bebidas,30,55,15,1650,1200
+2026-04-22,Frappé,Bebidas,22,65,20,1430,990
+2026-04-22,Té chai,Bebidas,13,50,12,650,494
+2026-04-22,Pan dulce,Panadería,40,22,8,880,560
+2026-04-22,Croissant,Panadería,15,38,14,570,360
+2026-04-22,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-04-22,Ensalada,Alimentos,3,95,42,285,159
+2026-04-23,Café americano,Bebidas,51,35,9,1785,1326
+2026-04-23,Latte,Bebidas,39,55,15,2145,1560
+2026-04-23,Frappé,Bebidas,18,65,20,1170,810
+2026-04-23,Té chai,Bebidas,4,50,12,200,152
+2026-04-23,Pan dulce,Panadería,41,22,8,902,574
+2026-04-23,Croissant,Panadería,10,38,14,380,240
+2026-04-23,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-04-23,Ensalada,Alimentos,7,95,42,665,371
+2026-04-24,Café americano,Bebidas,36,35,9,1260,936
+2026-04-24,Latte,Bebidas,32,55,15,1760,1280
+2026-04-24,Frappé,Bebidas,18,65,20,1170,810
+2026-04-24,Té chai,Bebidas,5,50,12,250,190
+2026-04-24,Pan dulce,Panadería,36,22,8,792,504
+2026-04-24,Croissant,Panadería,15,38,14,570,360
+2026-04-24,Baguette de jamón,Alimentos,7,85,38,595,329
+2026-04-24,Ensalada,Alimentos,4,95,42,380,212
+2026-04-25,Café americano,Bebidas,65,35,9,2275,1690
+2026-04-25,Latte,Bebidas,38,55,15,2090,1520
+2026-04-25,Frappé,Bebidas,20,65,20,1300,900
+2026-04-25,Té chai,Bebidas,11,50,12,550,418
+2026-04-25,Pan dulce,Panadería,52,22,8,1144,728
+2026-04-25,Croissant,Panadería,17,38,14,646,408
+2026-04-25,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-04-25,Ensalada,Alimentos,8,95,42,760,424
+2026-04-26,Café americano,Bebidas,49,35,9,1715,1274
+2026-04-26,Latte,Bebidas,39,55,15,2145,1560
+2026-04-26,Frappé,Bebidas,22,65,20,1430,990
+2026-04-26,Té chai,Bebidas,9,50,12,450,342
+2026-04-26,Pan dulce,Panadería,39,22,8,858,546
+2026-04-26,Croissant,Panadería,26,38,14,988,624
+2026-04-26,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-04-26,Ensalada,Alimentos,6,95,42,570,318
+2026-04-27,Café americano,Bebidas,35,35,9,1225,910
+2026-04-27,Latte,Bebidas,25,55,15,1375,1000
+2026-04-27,Frappé,Bebidas,23,65,20,1495,1035
+2026-04-27,Té chai,Bebidas,11,50,12,550,418
+2026-04-27,Pan dulce,Panadería,41,22,8,902,574
+2026-04-27,Croissant,Panadería,13,38,14,494,312
+2026-04-27,Baguette de jamón,Alimentos,7,85,38,595,329
+2026-04-27,Ensalada,Alimentos,3,95,42,285,159
+2026-04-28,Café americano,Bebidas,43,35,9,1505,1118
+2026-04-28,Latte,Bebidas,28,55,15,1540,1120
+2026-04-28,Frappé,Bebidas,13,65,20,845,585
+2026-04-28,Té chai,Bebidas,9,50,12,450,342
+2026-04-28,Pan dulce,Panadería,29,22,8,638,406
+2026-04-28,Croissant,Panadería,11,38,14,418,264
+2026-04-28,Baguette de jamón,Alimentos,17,85,38,1445,799
+2026-04-28,Ensalada,Alimentos,5,95,42,475,265
+2026-04-29,Café americano,Bebidas,39,35,9,1365,1014
+2026-04-29,Latte,Bebidas,33,55,15,1815,1320
+2026-04-29,Frappé,Bebidas,23,65,20,1495,1035
+2026-04-29,Té chai,Bebidas,13,50,12,650,494
+2026-04-29,Pan dulce,Panadería,31,22,8,682,434
+2026-04-29,Croissant,Panadería,16,38,14,608,384
+2026-04-29,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-04-29,Ensalada,Alimentos,5,95,42,475,265
+2026-04-30,Café americano,Bebidas,42,35,9,1470,1092
+2026-04-30,Latte,Bebidas,21,55,15,1155,840
+2026-04-30,Frappé,Bebidas,17,65,20,1105,765
+2026-04-30,Té chai,Bebidas,13,50,12,650,494
+2026-04-30,Pan dulce,Panadería,36,22,8,792,504
+2026-04-30,Croissant,Panadería,21,38,14,798,504
+2026-04-30,Baguette de jamón,Alimentos,7,85,38,595,329
+2026-04-30,Ensalada,Alimentos,4,95,42,380,212
+2026-05-01,Café americano,Bebidas,38,35,9,1330,988
+2026-05-01,Latte,Bebidas,34,55,15,1870,1360
+2026-05-01,Frappé,Bebidas,19,65,20,1235,855
+2026-05-01,Té chai,Bebidas,12,50,12,600,456
+2026-05-01,Pan dulce,Panadería,36,22,8,792,504
+2026-05-01,Croissant,Panadería,14,38,14,532,336
+2026-05-01,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-05-01,Ensalada,Alimentos,5,95,42,475,265
+2026-05-02,Café americano,Bebidas,54,35,9,1890,1404
+2026-05-02,Latte,Bebidas,33,55,15,1815,1320
+2026-05-02,Frappé,Bebidas,21,65,20,1365,945
+2026-05-02,Té chai,Bebidas,16,50,12,800,608
+2026-05-02,Pan dulce,Panadería,51,22,8,1122,714
+2026-05-02,Croissant,Panadería,25,38,14,950,600
+2026-05-02,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-05-02,Ensalada,Alimentos,8,95,42,760,424
+2026-05-03,Café americano,Bebidas,55,35,9,1925,1430
+2026-05-03,Latte,Bebidas,34,55,15,1870,1360
+2026-05-03,Frappé,Bebidas,19,65,20,1235,855
+2026-05-03,Té chai,Bebidas,18,50,12,900,684
+2026-05-03,Pan dulce,Panadería,54,22,8,1188,756
+2026-05-03,Croissant,Panadería,21,38,14,798,504
+2026-05-03,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-05-03,Ensalada,Alimentos,14,95,42,1330,742
+2026-05-04,Café americano,Bebidas,33,35,9,1155,858
+2026-05-04,Latte,Bebidas,26,55,15,1430,1040
+2026-05-04,Frappé,Bebidas,20,65,20,1300,900
+2026-05-04,Té chai,Bebidas,8,50,12,400,304
+2026-05-04,Pan dulce,Panadería,30,22,8,660,420
+2026-05-04,Croissant,Panadería,13,38,14,494,312
+2026-05-04,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-05-04,Ensalada,Alimentos,5,95,42,475,265
+2026-05-05,Café americano,Bebidas,53,35,9,1855,1378
+2026-05-05,Latte,Bebidas,36,55,15,1980,1440
+2026-05-05,Frappé,Bebidas,16,65,20,1040,720
+2026-05-05,Té chai,Bebidas,8,50,12,400,304
+2026-05-05,Pan dulce,Panadería,34,22,8,748,476
+2026-05-05,Croissant,Panadería,13,38,14,494,312
+2026-05-05,Baguette de jamón,Alimentos,5,85,38,425,235
+2026-05-05,Ensalada,Alimentos,4,95,42,380,212
+2026-05-06,Café americano,Bebidas,39,35,9,1365,1014
+2026-05-06,Latte,Bebidas,37,55,15,2035,1480
+2026-05-06,Frappé,Bebidas,15,65,20,975,675
+2026-05-06,Té chai,Bebidas,6,50,12,300,228
+2026-05-06,Pan dulce,Panadería,33,22,8,726,462
+2026-05-06,Croissant,Panadería,22,38,14,836,528
+2026-05-06,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-05-06,Ensalada,Alimentos,7,95,42,665,371
+2026-05-07,Café americano,Bebidas,48,35,9,1680,1248
+2026-05-07,Latte,Bebidas,22,55,15,1210,880
+2026-05-07,Frappé,Bebidas,20,65,20,1300,900
+2026-05-07,Té chai,Bebidas,5,50,12,250,190
+2026-05-07,Pan dulce,Panadería,25,22,8,550,350
+2026-05-07,Croissant,Panadería,24,38,14,912,576
+2026-05-07,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-05-07,Ensalada,Alimentos,9,95,42,855,477
+2026-05-08,Café americano,Bebidas,40,35,9,1400,1040
+2026-05-08,Latte,Bebidas,25,55,15,1375,1000
+2026-05-08,Frappé,Bebidas,12,65,20,780,540
+2026-05-08,Té chai,Bebidas,5,50,12,250,190
+2026-05-08,Pan dulce,Panadería,28,22,8,616,392
+2026-05-08,Croissant,Panadería,20,38,14,760,480
+2026-05-08,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-05-08,Ensalada,Alimentos,6,95,42,570,318
+2026-05-09,Café americano,Bebidas,56,35,9,1960,1456
+2026-05-09,Latte,Bebidas,35,55,15,1925,1400
+2026-05-09,Frappé,Bebidas,20,65,20,1300,900
+2026-05-09,Té chai,Bebidas,12,50,12,600,456
+2026-05-09,Pan dulce,Panadería,59,22,8,1298,826
+2026-05-09,Croissant,Panadería,18,38,14,684,432
+2026-05-09,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-05-09,Ensalada,Alimentos,4,95,42,380,212
+2026-05-10,Café americano,Bebidas,60,35,9,2100,1560
+2026-05-10,Latte,Bebidas,26,55,15,1430,1040
+2026-05-10,Frappé,Bebidas,23,65,20,1495,1035
+2026-05-10,Té chai,Bebidas,18,50,12,900,684
+2026-05-10,Pan dulce,Panadería,40,22,8,880,560
+2026-05-10,Croissant,Panadería,20,38,14,760,480
+2026-05-10,Baguette de jamón,Alimentos,23,85,38,1955,1081
+2026-05-10,Ensalada,Alimentos,10,95,42,950,530
+2026-05-11,Café americano,Bebidas,41,35,9,1435,1066
+2026-05-11,Latte,Bebidas,31,55,15,1705,1240
+2026-05-11,Frappé,Bebidas,17,65,20,1105,765
+2026-05-11,Té chai,Bebidas,9,50,12,450,342
+2026-05-11,Pan dulce,Panadería,24,22,8,528,336
+2026-05-11,Croissant,Panadería,9,38,14,342,216
+2026-05-11,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-05-11,Ensalada,Alimentos,10,95,42,950,530
+2026-05-12,Café americano,Bebidas,36,35,9,1260,936
+2026-05-12,Latte,Bebidas,25,55,15,1375,1000
+2026-05-12,Frappé,Bebidas,14,65,20,910,630
+2026-05-12,Té chai,Bebidas,9,50,12,450,342
+2026-05-12,Pan dulce,Panadería,21,22,8,462,294
+2026-05-12,Croissant,Panadería,20,38,14,760,480
+2026-05-12,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-05-12,Ensalada,Alimentos,7,95,42,665,371
+2026-05-13,Café americano,Bebidas,35,35,9,1225,910
+2026-05-13,Latte,Bebidas,29,55,15,1595,1160
+2026-05-13,Frappé,Bebidas,21,65,20,1365,945
+2026-05-13,Té chai,Bebidas,12,50,12,600,456
+2026-05-13,Pan dulce,Panadería,33,22,8,726,462
+2026-05-13,Croissant,Panadería,12,38,14,456,288
+2026-05-13,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-05-13,Ensalada,Alimentos,5,95,42,475,265
+2026-05-14,Café americano,Bebidas,31,35,9,1085,806
+2026-05-14,Latte,Bebidas,35,55,15,1925,1400
+2026-05-14,Frappé,Bebidas,15,65,20,975,675
+2026-05-14,Té chai,Bebidas,9,50,12,450,342
+2026-05-14,Pan dulce,Panadería,27,22,8,594,378
+2026-05-14,Croissant,Panadería,11,38,14,418,264
+2026-05-14,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-05-14,Ensalada,Alimentos,5,95,42,475,265
+2026-05-15,Café americano,Bebidas,40,35,9,1400,1040
+2026-05-15,Latte,Bebidas,24,55,15,1320,960
+2026-05-15,Frappé,Bebidas,20,65,20,1300,900
+2026-05-15,Té chai,Bebidas,8,50,12,400,304
+2026-05-15,Pan dulce,Panadería,34,22,8,748,476
+2026-05-15,Croissant,Panadería,15,38,14,570,360
+2026-05-15,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-05-15,Ensalada,Alimentos,6,95,42,570,318
+2026-05-16,Café americano,Bebidas,56,35,9,1960,1456
+2026-05-16,Latte,Bebidas,35,55,15,1925,1400
+2026-05-16,Frappé,Bebidas,30,65,20,1950,1350
+2026-05-16,Té chai,Bebidas,16,50,12,800,608
+2026-05-16,Pan dulce,Panadería,43,22,8,946,602
+2026-05-16,Croissant,Panadería,18,38,14,684,432
+2026-05-16,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-05-16,Ensalada,Alimentos,11,95,42,1045,583
+2026-05-17,Café americano,Bebidas,47,35,9,1645,1222
+2026-05-17,Latte,Bebidas,37,55,15,2035,1480
+2026-05-17,Frappé,Bebidas,34,65,20,2210,1530
+2026-05-17,Té chai,Bebidas,17,50,12,850,646
+2026-05-17,Pan dulce,Panadería,45,22,8,990,630
+2026-05-17,Croissant,Panadería,16,38,14,608,384
+2026-05-17,Baguette de jamón,Alimentos,22,85,38,1870,1034
+2026-05-17,Ensalada,Alimentos,10,95,42,950,530
+2026-05-18,Café americano,Bebidas,37,35,9,1295,962
+2026-05-18,Latte,Bebidas,30,55,15,1650,1200
+2026-05-18,Frappé,Bebidas,23,65,20,1495,1035
+2026-05-18,Té chai,Bebidas,10,50,12,500,380
+2026-05-18,Pan dulce,Panadería,37,22,8,814,518
+2026-05-18,Croissant,Panadería,18,38,14,684,432
+2026-05-18,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-05-18,Ensalada,Alimentos,6,95,42,570,318
+2026-05-19,Café americano,Bebidas,44,35,9,1540,1144
+2026-05-19,Latte,Bebidas,22,55,15,1210,880
+2026-05-19,Frappé,Bebidas,14,65,20,910,630
+2026-05-19,Té chai,Bebidas,8,50,12,400,304
+2026-05-19,Pan dulce,Panadería,37,22,8,814,518
+2026-05-19,Croissant,Panadería,9,38,14,342,216
+2026-05-19,Baguette de jamón,Alimentos,17,85,38,1445,799
+2026-05-19,Ensalada,Alimentos,7,95,42,665,371
+2026-05-20,Café americano,Bebidas,33,35,9,1155,858
+2026-05-20,Latte,Bebidas,25,55,15,1375,1000
+2026-05-20,Frappé,Bebidas,14,65,20,910,630
+2026-05-20,Té chai,Bebidas,5,50,12,250,190
+2026-05-20,Pan dulce,Panadería,42,22,8,924,588
+2026-05-20,Croissant,Panadería,14,38,14,532,336
+2026-05-20,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-05-20,Ensalada,Alimentos,6,95,42,570,318
+2026-05-21,Café americano,Bebidas,25,35,9,875,650
+2026-05-21,Latte,Bebidas,33,55,15,1815,1320
+2026-05-21,Frappé,Bebidas,21,65,20,1365,945
+2026-05-21,Té chai,Bebidas,7,50,12,350,266
+2026-05-21,Pan dulce,Panadería,29,22,8,638,406
+2026-05-21,Croissant,Panadería,12,38,14,456,288
+2026-05-21,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-05-21,Ensalada,Alimentos,11,95,42,1045,583
+2026-05-22,Café americano,Bebidas,42,35,9,1470,1092
+2026-05-22,Latte,Bebidas,36,55,15,1980,1440
+2026-05-22,Frappé,Bebidas,14,65,20,910,630
+2026-05-22,Té chai,Bebidas,8,50,12,400,304
+2026-05-22,Pan dulce,Panadería,30,22,8,660,420
+2026-05-22,Croissant,Panadería,12,38,14,456,288
+2026-05-22,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-05-22,Ensalada,Alimentos,5,95,42,475,265
+2026-05-23,Café americano,Bebidas,46,35,9,1610,1196
+2026-05-23,Latte,Bebidas,34,55,15,1870,1360
+2026-05-23,Frappé,Bebidas,33,65,20,2145,1485
+2026-05-23,Té chai,Bebidas,15,50,12,750,570
+2026-05-23,Pan dulce,Panadería,42,22,8,924,588
+2026-05-23,Croissant,Panadería,19,38,14,722,456
+2026-05-23,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-05-23,Ensalada,Alimentos,8,95,42,760,424
+2026-05-24,Café americano,Bebidas,52,35,9,1820,1352
+2026-05-24,Latte,Bebidas,36,55,15,1980,1440
+2026-05-24,Frappé,Bebidas,21,65,20,1365,945
+2026-05-24,Té chai,Bebidas,16,50,12,800,608
+2026-05-24,Pan dulce,Panadería,48,22,8,1056,672
+2026-05-24,Croissant,Panadería,24,38,14,912,576
+2026-05-24,Baguette de jamón,Alimentos,21,85,38,1785,987
+2026-05-24,Ensalada,Alimentos,5,95,42,475,265
+2026-05-25,Café americano,Bebidas,36,35,9,1260,936
+2026-05-25,Latte,Bebidas,34,55,15,1870,1360
+2026-05-25,Frappé,Bebidas,19,65,20,1235,855
+2026-05-25,Té chai,Bebidas,16,50,12,800,608
+2026-05-25,Pan dulce,Panadería,46,22,8,1012,644
+2026-05-25,Croissant,Panadería,19,38,14,722,456
+2026-05-25,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-05-25,Ensalada,Alimentos,4,95,42,380,212
+2026-05-26,Café americano,Bebidas,39,35,9,1365,1014
+2026-05-26,Latte,Bebidas,25,55,15,1375,1000
+2026-05-26,Frappé,Bebidas,14,65,20,910,630
+2026-05-26,Té chai,Bebidas,14,50,12,700,532
+2026-05-26,Pan dulce,Panadería,22,22,8,484,308
+2026-05-26,Croissant,Panadería,17,38,14,646,408
+2026-05-26,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-05-26,Ensalada,Alimentos,7,95,42,665,371
+2026-05-27,Café americano,Bebidas,27,35,9,945,702
+2026-05-27,Latte,Bebidas,25,55,15,1375,1000
+2026-05-27,Frappé,Bebidas,17,65,20,1105,765
+2026-05-27,Té chai,Bebidas,6,50,12,300,228
+2026-05-27,Pan dulce,Panadería,38,22,8,836,532
+2026-05-27,Croissant,Panadería,14,38,14,532,336
+2026-05-27,Baguette de jamón,Alimentos,7,85,38,595,329
+2026-05-27,Ensalada,Alimentos,5,95,42,475,265
+2026-05-28,Café americano,Bebidas,34,35,9,1190,884
+2026-05-28,Latte,Bebidas,28,55,15,1540,1120
+2026-05-28,Frappé,Bebidas,20,65,20,1300,900
+2026-05-28,Té chai,Bebidas,15,50,12,750,570
+2026-05-28,Pan dulce,Panadería,37,22,8,814,518
+2026-05-28,Croissant,Panadería,10,38,14,380,240
+2026-05-28,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-05-28,Ensalada,Alimentos,5,95,42,475,265
+2026-05-29,Café americano,Bebidas,33,35,9,1155,858
+2026-05-29,Latte,Bebidas,18,55,15,990,720
+2026-05-29,Frappé,Bebidas,17,65,20,1105,765
+2026-05-29,Té chai,Bebidas,9,50,12,450,342
+2026-05-29,Pan dulce,Panadería,33,22,8,726,462
+2026-05-29,Croissant,Panadería,13,38,14,494,312
+2026-05-29,Baguette de jamón,Alimentos,7,85,38,595,329
+2026-05-29,Ensalada,Alimentos,3,95,42,285,159
+2026-05-30,Café americano,Bebidas,45,35,9,1575,1170
+2026-05-30,Latte,Bebidas,32,55,15,1760,1280
+2026-05-30,Frappé,Bebidas,23,65,20,1495,1035
+2026-05-30,Té chai,Bebidas,16,50,12,800,608
+2026-05-30,Pan dulce,Panadería,40,22,8,880,560
+2026-05-30,Croissant,Panadería,21,38,14,798,504
+2026-05-30,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-05-30,Ensalada,Alimentos,6,95,42,570,318
+2026-05-31,Café americano,Bebidas,62,35,9,2170,1612
+2026-05-31,Latte,Bebidas,26,55,15,1430,1040
+2026-05-31,Frappé,Bebidas,29,65,20,1885,1305
+2026-05-31,Té chai,Bebidas,18,50,12,900,684
+2026-05-31,Pan dulce,Panadería,46,22,8,1012,644
+2026-05-31,Croissant,Panadería,17,38,14,646,408
+2026-05-31,Baguette de jamón,Alimentos,17,85,38,1445,799
+2026-05-31,Ensalada,Alimentos,13,95,42,1235,689
+2026-06-01,Café americano,Bebidas,51,35,9,1785,1326
+2026-06-01,Latte,Bebidas,30,55,15,1650,1200
+2026-06-01,Frappé,Bebidas,14,65,20,910,630
+2026-06-01,Té chai,Bebidas,12,50,12,600,456
+2026-06-01,Pan dulce,Panadería,42,22,8,924,588
+2026-06-01,Croissant,Panadería,18,38,14,684,432
+2026-06-01,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-06-01,Ensalada,Alimentos,7,95,42,665,371
+2026-06-02,Café americano,Bebidas,43,35,9,1505,1118
+2026-06-02,Latte,Bebidas,29,55,15,1595,1160
+2026-06-02,Frappé,Bebidas,18,65,20,1170,810
+2026-06-02,Té chai,Bebidas,9,50,12,450,342
+2026-06-02,Pan dulce,Panadería,43,22,8,946,602
+2026-06-02,Croissant,Panadería,17,38,14,646,408
+2026-06-02,Baguette de jamón,Alimentos,20,85,38,1700,940
+2026-06-02,Ensalada,Alimentos,4,95,42,380,212
+2026-06-03,Café americano,Bebidas,38,35,9,1330,988
+2026-06-03,Latte,Bebidas,34,55,15,1870,1360
+2026-06-03,Frappé,Bebidas,20,65,20,1300,900
+2026-06-03,Té chai,Bebidas,14,50,12,700,532
+2026-06-03,Pan dulce,Panadería,35,22,8,770,490
+2026-06-03,Croissant,Panadería,16,38,14,608,384
+2026-06-03,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-06-03,Ensalada,Alimentos,6,95,42,570,318
+2026-06-04,Café americano,Bebidas,33,35,9,1155,858
+2026-06-04,Latte,Bebidas,37,55,15,2035,1480
+2026-06-04,Frappé,Bebidas,24,65,20,1560,1080
+2026-06-04,Té chai,Bebidas,18,50,12,900,684
+2026-06-04,Pan dulce,Panadería,39,22,8,858,546
+2026-06-04,Croissant,Panadería,23,38,14,874,552
+2026-06-04,Baguette de jamón,Alimentos,7,85,38,595,329
+2026-06-04,Ensalada,Alimentos,9,95,42,855,477
+2026-06-05,Café americano,Bebidas,48,35,9,1680,1248
+2026-06-05,Latte,Bebidas,35,55,15,1925,1400
+2026-06-05,Frappé,Bebidas,24,65,20,1560,1080
+2026-06-05,Té chai,Bebidas,15,50,12,750,570
+2026-06-05,Pan dulce,Panadería,44,22,8,968,616
+2026-06-05,Croissant,Panadería,14,38,14,532,336
+2026-06-05,Baguette de jamón,Alimentos,17,85,38,1445,799
+2026-06-05,Ensalada,Alimentos,9,95,42,855,477
+2026-06-06,Café americano,Bebidas,58,35,9,2030,1508
+2026-06-06,Latte,Bebidas,37,55,15,2035,1480
+2026-06-06,Frappé,Bebidas,21,65,20,1365,945
+2026-06-06,Té chai,Bebidas,18,50,12,900,684
+2026-06-06,Pan dulce,Panadería,46,22,8,1012,644
+2026-06-06,Croissant,Panadería,30,38,14,1140,720
+2026-06-06,Baguette de jamón,Alimentos,22,85,38,1870,1034
+2026-06-06,Ensalada,Alimentos,7,95,42,665,371
+2026-06-07,Café americano,Bebidas,62,35,9,2170,1612
+2026-06-07,Latte,Bebidas,45,55,15,2475,1800
+2026-06-07,Frappé,Bebidas,27,65,20,1755,1215
+2026-06-07,Té chai,Bebidas,15,50,12,750,570
+2026-06-07,Pan dulce,Panadería,46,22,8,1012,644
+2026-06-07,Croissant,Panadería,21,38,14,798,504
+2026-06-07,Baguette de jamón,Alimentos,17,85,38,1445,799
+2026-06-07,Ensalada,Alimentos,7,95,42,665,371
+2026-06-08,Café americano,Bebidas,49,35,9,1715,1274
+2026-06-08,Latte,Bebidas,21,55,15,1155,840
+2026-06-08,Frappé,Bebidas,14,65,20,910,630
+2026-06-08,Té chai,Bebidas,14,50,12,700,532
+2026-06-08,Pan dulce,Panadería,32,22,8,704,448
+2026-06-08,Croissant,Panadería,12,38,14,456,288
+2026-06-08,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-06-08,Ensalada,Alimentos,5,95,42,475,265
+2026-06-09,Café americano,Bebidas,43,35,9,1505,1118
+2026-06-09,Latte,Bebidas,41,55,15,2255,1640
+2026-06-09,Frappé,Bebidas,15,65,20,975,675
+2026-06-09,Té chai,Bebidas,14,50,12,700,532
+2026-06-09,Pan dulce,Panadería,43,22,8,946,602
+2026-06-09,Croissant,Panadería,16,38,14,608,384
+2026-06-09,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-06-09,Ensalada,Alimentos,6,95,42,570,318
+2026-06-10,Café americano,Bebidas,38,35,9,1330,988
+2026-06-10,Latte,Bebidas,37,55,15,2035,1480
+2026-06-10,Frappé,Bebidas,14,65,20,910,630
+2026-06-10,Té chai,Bebidas,11,50,12,550,418
+2026-06-10,Pan dulce,Panadería,33,22,8,726,462
+2026-06-10,Croissant,Panadería,13,38,14,494,312
+2026-06-10,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-06-10,Ensalada,Alimentos,10,95,42,950,530
+2026-06-11,Café americano,Bebidas,43,35,9,1505,1118
+2026-06-11,Latte,Bebidas,37,55,15,2035,1480
+2026-06-11,Frappé,Bebidas,22,65,20,1430,990
+2026-06-11,Té chai,Bebidas,12,50,12,600,456
+2026-06-11,Pan dulce,Panadería,42,22,8,924,588
+2026-06-11,Croissant,Panadería,16,38,14,608,384
+2026-06-11,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-06-11,Ensalada,Alimentos,4,95,42,380,212
+2026-06-12,Café americano,Bebidas,49,35,9,1715,1274
+2026-06-12,Latte,Bebidas,29,55,15,1595,1160
+2026-06-12,Frappé,Bebidas,23,65,20,1495,1035
+2026-06-12,Té chai,Bebidas,18,50,12,900,684
+2026-06-12,Pan dulce,Panadería,31,22,8,682,434
+2026-06-12,Croissant,Panadería,26,38,14,988,624
+2026-06-12,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-06-12,Ensalada,Alimentos,3,95,42,285,159
+2026-06-13,Café americano,Bebidas,62,35,9,2170,1612
+2026-06-13,Latte,Bebidas,40,55,15,2200,1600
+2026-06-13,Frappé,Bebidas,34,65,20,2210,1530
+2026-06-13,Té chai,Bebidas,18,50,12,900,684
+2026-06-13,Pan dulce,Panadería,50,22,8,1100,700
+2026-06-13,Croissant,Panadería,26,38,14,988,624
+2026-06-13,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-06-13,Ensalada,Alimentos,9,95,42,855,477
+2026-06-14,Café americano,Bebidas,63,35,9,2205,1638
+2026-06-14,Latte,Bebidas,53,55,15,2915,2120
+2026-06-14,Frappé,Bebidas,29,65,20,1885,1305
+2026-06-14,Té chai,Bebidas,15,50,12,750,570
+2026-06-14,Pan dulce,Panadería,49,22,8,1078,686
+2026-06-14,Croissant,Panadería,27,38,14,1026,648
+2026-06-14,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-06-14,Ensalada,Alimentos,6,95,42,570,318
+2026-06-15,Café americano,Bebidas,48,35,9,1680,1248
+2026-06-15,Latte,Bebidas,37,55,15,2035,1480
+2026-06-15,Frappé,Bebidas,18,65,20,1170,810
+2026-06-15,Té chai,Bebidas,8,50,12,400,304
+2026-06-15,Pan dulce,Panadería,29,22,8,638,406
+2026-06-15,Croissant,Panadería,21,38,14,798,504
+2026-06-15,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-06-15,Ensalada,Alimentos,8,95,42,760,424
+2026-06-16,Café americano,Bebidas,45,35,9,1575,1170
+2026-06-16,Latte,Bebidas,40,55,15,2200,1600
+2026-06-16,Frappé,Bebidas,22,65,20,1430,990
+2026-06-16,Té chai,Bebidas,9,50,12,450,342
+2026-06-16,Pan dulce,Panadería,32,22,8,704,448
+2026-06-16,Croissant,Panadería,17,38,14,646,408
+2026-06-16,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-06-16,Ensalada,Alimentos,10,95,42,950,530
+2026-06-17,Café americano,Bebidas,57,35,9,1995,1482
+2026-06-17,Latte,Bebidas,33,55,15,1815,1320
+2026-06-17,Frappé,Bebidas,19,65,20,1235,855
+2026-06-17,Té chai,Bebidas,10,50,12,500,380
+2026-06-17,Pan dulce,Panadería,42,22,8,924,588
+2026-06-17,Croissant,Panadería,14,38,14,532,336
+2026-06-17,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-06-17,Ensalada,Alimentos,7,95,42,665,371
+2026-06-18,Café americano,Bebidas,35,35,9,1225,910
+2026-06-18,Latte,Bebidas,37,55,15,2035,1480
+2026-06-18,Frappé,Bebidas,19,65,20,1235,855
+2026-06-18,Té chai,Bebidas,15,50,12,750,570
+2026-06-18,Pan dulce,Panadería,42,22,8,924,588
+2026-06-18,Croissant,Panadería,21,38,14,798,504
+2026-06-18,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-06-18,Ensalada,Alimentos,4,95,42,380,212
+2026-06-19,Café americano,Bebidas,49,35,9,1715,1274
+2026-06-19,Latte,Bebidas,41,55,15,2255,1640
+2026-06-19,Frappé,Bebidas,22,65,20,1430,990
+2026-06-19,Té chai,Bebidas,17,50,12,850,646
+2026-06-19,Pan dulce,Panadería,44,22,8,968,616
+2026-06-19,Croissant,Panadería,21,38,14,798,504
+2026-06-19,Baguette de jamón,Alimentos,8,85,38,680,376
+2026-06-19,Ensalada,Alimentos,3,95,42,285,159
+2026-06-20,Café americano,Bebidas,61,35,9,2135,1586
+2026-06-20,Latte,Bebidas,41,55,15,2255,1640
+2026-06-20,Frappé,Bebidas,26,65,20,1690,1170
+2026-06-20,Té chai,Bebidas,12,50,12,600,456
+2026-06-20,Pan dulce,Panadería,48,22,8,1056,672
+2026-06-20,Croissant,Panadería,28,38,14,1064,672
+2026-06-20,Baguette de jamón,Alimentos,22,85,38,1870,1034
+2026-06-20,Ensalada,Alimentos,15,95,42,1425,795
+2026-06-21,Café americano,Bebidas,62,35,9,2170,1612
+2026-06-21,Latte,Bebidas,47,55,15,2585,1880
+2026-06-21,Frappé,Bebidas,27,65,20,1755,1215
+2026-06-21,Té chai,Bebidas,19,50,12,950,722
+2026-06-21,Pan dulce,Panadería,54,22,8,1188,756
+2026-06-21,Croissant,Panadería,28,38,14,1064,672
+2026-06-21,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-06-21,Ensalada,Alimentos,12,95,42,1140,636
+2026-06-22,Café americano,Bebidas,38,35,9,1330,988
+2026-06-22,Latte,Bebidas,28,55,15,1540,1120
+2026-06-22,Frappé,Bebidas,25,65,20,1625,1125
+2026-06-22,Té chai,Bebidas,9,50,12,450,342
+2026-06-22,Pan dulce,Panadería,43,22,8,946,602
+2026-06-22,Croissant,Panadería,12,38,14,456,288
+2026-06-22,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-06-22,Ensalada,Alimentos,8,95,42,760,424
+2026-06-23,Café americano,Bebidas,36,35,9,1260,936
+2026-06-23,Latte,Bebidas,33,55,15,1815,1320
+2026-06-23,Frappé,Bebidas,21,65,20,1365,945
+2026-06-23,Té chai,Bebidas,12,50,12,600,456
+2026-06-23,Pan dulce,Panadería,43,22,8,946,602
+2026-06-23,Croissant,Panadería,21,38,14,798,504
+2026-06-23,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-06-23,Ensalada,Alimentos,4,95,42,380,212
+2026-06-24,Café americano,Bebidas,45,35,9,1575,1170
+2026-06-24,Latte,Bebidas,26,55,15,1430,1040
+2026-06-24,Frappé,Bebidas,18,65,20,1170,810
+2026-06-24,Té chai,Bebidas,20,50,12,1000,760
+2026-06-24,Pan dulce,Panadería,24,22,8,528,336
+2026-06-24,Croissant,Panadería,19,38,14,722,456
+2026-06-24,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-06-24,Ensalada,Alimentos,6,95,42,570,318
+2026-06-25,Café americano,Bebidas,37,35,9,1295,962
+2026-06-25,Latte,Bebidas,32,55,15,1760,1280
+2026-06-25,Frappé,Bebidas,23,65,20,1495,1035
+2026-06-25,Té chai,Bebidas,9,50,12,450,342
+2026-06-25,Pan dulce,Panadería,57,22,8,1254,798
+2026-06-25,Croissant,Panadería,19,38,14,722,456
+2026-06-25,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-06-25,Ensalada,Alimentos,5,95,42,475,265
+2026-06-26,Café americano,Bebidas,51,35,9,1785,1326
+2026-06-26,Latte,Bebidas,33,55,15,1815,1320
+2026-06-26,Frappé,Bebidas,25,65,20,1625,1125
+2026-06-26,Té chai,Bebidas,16,50,12,800,608
+2026-06-26,Pan dulce,Panadería,36,22,8,792,504
+2026-06-26,Croissant,Panadería,15,38,14,570,360
+2026-06-26,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-06-26,Ensalada,Alimentos,7,95,42,665,371
+2026-06-27,Café americano,Bebidas,46,35,9,1610,1196
+2026-06-27,Latte,Bebidas,41,55,15,2255,1640
+2026-06-27,Frappé,Bebidas,25,65,20,1625,1125
+2026-06-27,Té chai,Bebidas,15,50,12,750,570
+2026-06-27,Pan dulce,Panadería,53,22,8,1166,742
+2026-06-27,Croissant,Panadería,25,38,14,950,600
+2026-06-27,Baguette de jamón,Alimentos,21,85,38,1785,987
+2026-06-27,Ensalada,Alimentos,5,95,42,475,265
+2026-06-28,Café americano,Bebidas,69,35,9,2415,1794
+2026-06-28,Latte,Bebidas,46,55,15,2530,1840
+2026-06-28,Frappé,Bebidas,26,65,20,1690,1170
+2026-06-28,Té chai,Bebidas,27,50,12,1350,1026
+2026-06-28,Pan dulce,Panadería,60,22,8,1320,840
+2026-06-28,Croissant,Panadería,19,38,14,722,456
+2026-06-28,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-06-28,Ensalada,Alimentos,8,95,42,760,424
+2026-06-29,Café americano,Bebidas,57,35,9,1995,1482
+2026-06-29,Latte,Bebidas,30,55,15,1650,1200
+2026-06-29,Frappé,Bebidas,25,65,20,1625,1125
+2026-06-29,Té chai,Bebidas,7,50,12,350,266
+2026-06-29,Pan dulce,Panadería,33,22,8,726,462
+2026-06-29,Croissant,Panadería,18,38,14,684,432
+2026-06-29,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-06-29,Ensalada,Alimentos,5,95,42,475,265
+2026-06-30,Café americano,Bebidas,32,35,9,1120,832
+2026-06-30,Latte,Bebidas,38,55,15,2090,1520
+2026-06-30,Frappé,Bebidas,27,65,20,1755,1215
+2026-06-30,Té chai,Bebidas,16,50,12,800,608
+2026-06-30,Pan dulce,Panadería,33,22,8,726,462
+2026-06-30,Croissant,Panadería,18,38,14,684,432
+2026-06-30,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-06-30,Ensalada,Alimentos,3,95,42,285,159
+2026-07-01,Café americano,Bebidas,44,35,9,1540,1144
+2026-07-01,Latte,Bebidas,23,55,15,1265,920
+2026-07-01,Frappé,Bebidas,21,65,20,1365,945
+2026-07-01,Té chai,Bebidas,12,50,12,600,456
+2026-07-01,Pan dulce,Panadería,35,22,8,770,490
+2026-07-01,Croissant,Panadería,7,38,14,266,168
+2026-07-01,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-07-01,Ensalada,Alimentos,8,95,42,760,424
+2026-07-02,Café americano,Bebidas,42,35,9,1470,1092
+2026-07-02,Latte,Bebidas,42,55,15,2310,1680
+2026-07-02,Frappé,Bebidas,25,65,20,1625,1125
+2026-07-02,Té chai,Bebidas,13,50,12,650,494
+2026-07-02,Pan dulce,Panadería,34,22,8,748,476
+2026-07-02,Croissant,Panadería,19,38,14,722,456
+2026-07-02,Baguette de jamón,Alimentos,8,85,38,680,376
+2026-07-02,Ensalada,Alimentos,5,95,42,475,265
+2026-07-03,Café americano,Bebidas,48,35,9,1680,1248
+2026-07-03,Latte,Bebidas,21,55,15,1155,840
+2026-07-03,Frappé,Bebidas,23,65,20,1495,1035
+2026-07-03,Té chai,Bebidas,12,50,12,600,456
+2026-07-03,Pan dulce,Panadería,39,22,8,858,546
+2026-07-03,Croissant,Panadería,17,38,14,646,408
+2026-07-03,Baguette de jamón,Alimentos,8,85,38,680,376
+2026-07-03,Ensalada,Alimentos,7,95,42,665,371
+2026-07-04,Café americano,Bebidas,45,35,9,1575,1170
+2026-07-04,Latte,Bebidas,47,55,15,2585,1880
+2026-07-04,Frappé,Bebidas,18,65,20,1170,810
+2026-07-04,Té chai,Bebidas,12,50,12,600,456
+2026-07-04,Pan dulce,Panadería,55,22,8,1210,770
+2026-07-04,Croissant,Panadería,21,38,14,798,504
+2026-07-04,Baguette de jamón,Alimentos,22,85,38,1870,1034
+2026-07-04,Ensalada,Alimentos,7,95,42,665,371
+2026-07-05,Café americano,Bebidas,50,35,9,1750,1300
+2026-07-05,Latte,Bebidas,46,55,15,2530,1840
+2026-07-05,Frappé,Bebidas,32,65,20,2080,1440
+2026-07-05,Té chai,Bebidas,22,50,12,1100,836
+2026-07-05,Pan dulce,Panadería,62,22,8,1364,868
+2026-07-05,Croissant,Panadería,23,38,14,874,552
+2026-07-05,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-07-05,Ensalada,Alimentos,2,95,42,190,106
+2026-07-06,Café americano,Bebidas,59,35,9,2065,1534
+2026-07-06,Latte,Bebidas,33,55,15,1815,1320
+2026-07-06,Frappé,Bebidas,22,65,20,1430,990
+2026-07-06,Té chai,Bebidas,13,50,12,650,494
+2026-07-06,Pan dulce,Panadería,39,22,8,858,546
+2026-07-06,Croissant,Panadería,17,38,14,646,408
+2026-07-06,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-07-06,Ensalada,Alimentos,6,95,42,570,318
+2026-07-07,Café americano,Bebidas,53,35,9,1855,1378
+2026-07-07,Latte,Bebidas,27,55,15,1485,1080
+2026-07-07,Frappé,Bebidas,24,65,20,1560,1080
+2026-07-07,Té chai,Bebidas,13,50,12,650,494
+2026-07-07,Pan dulce,Panadería,47,22,8,1034,658
+2026-07-07,Croissant,Panadería,14,38,14,532,336
+2026-07-07,Baguette de jamón,Alimentos,17,85,38,1445,799
+2026-07-07,Ensalada,Alimentos,8,95,42,760,424
+2026-07-08,Café americano,Bebidas,42,35,9,1470,1092
+2026-07-08,Latte,Bebidas,39,55,15,2145,1560
+2026-07-08,Frappé,Bebidas,24,65,20,1560,1080
+2026-07-08,Té chai,Bebidas,12,50,12,600,456
+2026-07-08,Pan dulce,Panadería,33,22,8,726,462
+2026-07-08,Croissant,Panadería,21,38,14,798,504
+2026-07-08,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-07-08,Ensalada,Alimentos,5,95,42,475,265
+2026-07-09,Café americano,Bebidas,42,35,9,1470,1092
+2026-07-09,Latte,Bebidas,31,55,15,1705,1240
+2026-07-09,Frappé,Bebidas,20,65,20,1300,900
+2026-07-09,Té chai,Bebidas,8,50,12,400,304
+2026-07-09,Pan dulce,Panadería,29,22,8,638,406
+2026-07-09,Croissant,Panadería,19,38,14,722,456
+2026-07-09,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-07-09,Ensalada,Alimentos,8,95,42,760,424
+2026-07-10,Café americano,Bebidas,45,35,9,1575,1170
+2026-07-10,Latte,Bebidas,41,55,15,2255,1640
+2026-07-10,Frappé,Bebidas,23,65,20,1495,1035
+2026-07-10,Té chai,Bebidas,11,50,12,550,418
+2026-07-10,Pan dulce,Panadería,49,22,8,1078,686
+2026-07-10,Croissant,Panadería,18,38,14,684,432
+2026-07-10,Baguette de jamón,Alimentos,4,85,38,340,188
+2026-07-10,Ensalada,Alimentos,4,95,42,380,212
+2026-07-11,Café americano,Bebidas,68,35,9,2380,1768
+2026-07-11,Latte,Bebidas,46,55,15,2530,1840
+2026-07-11,Frappé,Bebidas,24,65,20,1560,1080
+2026-07-11,Té chai,Bebidas,16,50,12,800,608
+2026-07-11,Pan dulce,Panadería,76,22,8,1672,1064
+2026-07-11,Croissant,Panadería,32,38,14,1216,768
+2026-07-11,Baguette de jamón,Alimentos,26,85,38,2210,1222
+2026-07-11,Ensalada,Alimentos,12,95,42,1140,636
+2026-07-12,Café americano,Bebidas,67,35,9,2345,1742
+2026-07-12,Latte,Bebidas,40,55,15,2200,1600
+2026-07-12,Frappé,Bebidas,22,65,20,1430,990
+2026-07-12,Té chai,Bebidas,24,50,12,1200,912
+2026-07-12,Pan dulce,Panadería,59,22,8,1298,826
+2026-07-12,Croissant,Panadería,25,38,14,950,600
+2026-07-12,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-07-12,Ensalada,Alimentos,9,95,42,855,477
+2026-07-13,Café americano,Bebidas,45,35,9,1575,1170
+2026-07-13,Latte,Bebidas,32,55,15,1760,1280
+2026-07-13,Frappé,Bebidas,24,65,20,1560,1080
+2026-07-13,Té chai,Bebidas,11,50,12,550,418
+2026-07-13,Pan dulce,Panadería,33,22,8,726,462
+2026-07-13,Croissant,Panadería,24,38,14,912,576
+2026-07-13,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-07-13,Ensalada,Alimentos,13,95,42,1235,689
+2026-07-14,Café americano,Bebidas,43,35,9,1505,1118
+2026-07-14,Latte,Bebidas,32,55,15,1760,1280
+2026-07-14,Frappé,Bebidas,27,65,20,1755,1215
+2026-07-14,Té chai,Bebidas,11,50,12,550,418
+2026-07-14,Pan dulce,Panadería,41,22,8,902,574
+2026-07-14,Croissant,Panadería,24,38,14,912,576
+2026-07-14,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-07-14,Ensalada,Alimentos,10,95,42,950,530
+2026-07-15,Café americano,Bebidas,39,35,9,1365,1014
+2026-07-15,Latte,Bebidas,34,55,15,1870,1360
+2026-07-15,Frappé,Bebidas,15,65,20,975,675
+2026-07-15,Té chai,Bebidas,7,50,12,350,266
+2026-07-15,Pan dulce,Panadería,47,22,8,1034,658
+2026-07-15,Croissant,Panadería,14,38,14,532,336
+2026-07-15,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-07-15,Ensalada,Alimentos,5,95,42,475,265
+2026-07-16,Café americano,Bebidas,51,35,9,1785,1326
+2026-07-16,Latte,Bebidas,44,55,15,2420,1760
+2026-07-16,Frappé,Bebidas,15,65,20,975,675
+2026-07-16,Té chai,Bebidas,13,50,12,650,494
+2026-07-16,Pan dulce,Panadería,41,22,8,902,574
+2026-07-16,Croissant,Panadería,22,38,14,836,528
+2026-07-16,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-07-16,Ensalada,Alimentos,6,95,42,570,318
+2026-07-17,Café americano,Bebidas,46,35,9,1610,1196
+2026-07-17,Latte,Bebidas,39,55,15,2145,1560
+2026-07-17,Frappé,Bebidas,21,65,20,1365,945
+2026-07-17,Té chai,Bebidas,8,50,12,400,304
+2026-07-17,Pan dulce,Panadería,44,22,8,968,616
+2026-07-17,Croissant,Panadería,21,38,14,798,504
+2026-07-17,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-07-17,Ensalada,Alimentos,10,95,42,950,530
+2026-07-18,Café americano,Bebidas,56,35,9,1960,1456
+2026-07-18,Latte,Bebidas,52,55,15,2860,2080
+2026-07-18,Frappé,Bebidas,35,65,20,2275,1575
+2026-07-18,Té chai,Bebidas,16,50,12,800,608
+2026-07-18,Pan dulce,Panadería,53,22,8,1166,742
+2026-07-18,Croissant,Panadería,22,38,14,836,528
+2026-07-18,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-07-18,Ensalada,Alimentos,10,95,42,950,530
+2026-07-19,Café americano,Bebidas,71,35,9,2485,1846
+2026-07-19,Latte,Bebidas,42,55,15,2310,1680
+2026-07-19,Frappé,Bebidas,26,65,20,1690,1170
+2026-07-19,Té chai,Bebidas,22,50,12,1100,836
+2026-07-19,Pan dulce,Panadería,56,22,8,1232,784
+2026-07-19,Croissant,Panadería,29,38,14,1102,696
+2026-07-19,Baguette de jamón,Alimentos,27,85,38,2295,1269
+2026-07-19,Ensalada,Alimentos,10,95,42,950,530
+2026-07-20,Café americano,Bebidas,45,35,9,1575,1170
+2026-07-20,Latte,Bebidas,27,55,15,1485,1080
+2026-07-20,Frappé,Bebidas,13,65,20,845,585
+2026-07-20,Té chai,Bebidas,8,50,12,400,304
+2026-07-20,Pan dulce,Panadería,42,22,8,924,588
+2026-07-20,Croissant,Panadería,19,38,14,722,456
+2026-07-20,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-07-20,Ensalada,Alimentos,7,95,42,665,371
+2026-07-21,Café americano,Bebidas,44,35,9,1540,1144
+2026-07-21,Latte,Bebidas,27,55,15,1485,1080
+2026-07-21,Frappé,Bebidas,19,65,20,1235,855
+2026-07-21,Té chai,Bebidas,18,50,12,900,684
+2026-07-21,Pan dulce,Panadería,44,22,8,968,616
+2026-07-21,Croissant,Panadería,18,38,14,684,432
+2026-07-21,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-07-21,Ensalada,Alimentos,13,95,42,1235,689
+2026-07-22,Café americano,Bebidas,41,35,9,1435,1066
+2026-07-22,Latte,Bebidas,32,55,15,1760,1280
+2026-07-22,Frappé,Bebidas,23,65,20,1495,1035
+2026-07-22,Té chai,Bebidas,10,50,12,500,380
+2026-07-22,Pan dulce,Panadería,36,22,8,792,504
+2026-07-22,Croissant,Panadería,17,38,14,646,408
+2026-07-22,Baguette de jamón,Alimentos,8,85,38,680,376
+2026-07-22,Ensalada,Alimentos,5,95,42,475,265
+2026-07-23,Café americano,Bebidas,41,35,9,1435,1066
+2026-07-23,Latte,Bebidas,24,55,15,1320,960
+2026-07-23,Frappé,Bebidas,26,65,20,1690,1170
+2026-07-23,Té chai,Bebidas,9,50,12,450,342
+2026-07-23,Pan dulce,Panadería,36,22,8,792,504
+2026-07-23,Croissant,Panadería,17,38,14,646,408
+2026-07-23,Baguette de jamón,Alimentos,20,85,38,1700,940
+2026-07-23,Ensalada,Alimentos,8,95,42,760,424
+2026-07-24,Café americano,Bebidas,37,35,9,1295,962
+2026-07-24,Latte,Bebidas,38,55,15,2090,1520
+2026-07-24,Frappé,Bebidas,16,65,20,1040,720
+2026-07-24,Té chai,Bebidas,13,50,12,650,494
+2026-07-24,Pan dulce,Panadería,29,22,8,638,406
+2026-07-24,Croissant,Panadería,26,38,14,988,624
+2026-07-24,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-07-24,Ensalada,Alimentos,10,95,42,950,530
+2026-07-25,Café americano,Bebidas,67,35,9,2345,1742
+2026-07-25,Latte,Bebidas,43,55,15,2365,1720
+2026-07-25,Frappé,Bebidas,34,65,20,2210,1530
+2026-07-25,Té chai,Bebidas,13,50,12,650,494
+2026-07-25,Pan dulce,Panadería,53,22,8,1166,742
+2026-07-25,Croissant,Panadería,18,38,14,684,432
+2026-07-25,Baguette de jamón,Alimentos,25,85,38,2125,1175
+2026-07-25,Ensalada,Alimentos,12,95,42,1140,636
+2026-07-26,Café americano,Bebidas,61,35,9,2135,1586
+2026-07-26,Latte,Bebidas,40,55,15,2200,1600
+2026-07-26,Frappé,Bebidas,32,65,20,2080,1440
+2026-07-26,Té chai,Bebidas,12,50,12,600,456
+2026-07-26,Pan dulce,Panadería,53,22,8,1166,742
+2026-07-26,Croissant,Panadería,19,38,14,722,456
+2026-07-26,Baguette de jamón,Alimentos,20,85,38,1700,940
+2026-07-26,Ensalada,Alimentos,13,95,42,1235,689
+2026-07-27,Café americano,Bebidas,44,35,9,1540,1144
+2026-07-27,Latte,Bebidas,37,55,15,2035,1480
+2026-07-27,Frappé,Bebidas,25,65,20,1625,1125
+2026-07-27,Té chai,Bebidas,15,50,12,750,570
+2026-07-27,Pan dulce,Panadería,42,22,8,924,588
+2026-07-27,Croissant,Panadería,10,38,14,380,240
+2026-07-27,Baguette de jamón,Alimentos,8,85,38,680,376
+2026-07-27,Ensalada,Alimentos,5,95,42,475,265
+2026-07-28,Café americano,Bebidas,45,35,9,1575,1170
+2026-07-28,Latte,Bebidas,31,55,15,1705,1240
+2026-07-28,Frappé,Bebidas,28,65,20,1820,1260
+2026-07-28,Té chai,Bebidas,9,50,12,450,342
+2026-07-28,Pan dulce,Panadería,47,22,8,1034,658
+2026-07-28,Croissant,Panadería,23,38,14,874,552
+2026-07-28,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-07-28,Ensalada,Alimentos,9,95,42,855,477
+2026-07-29,Café americano,Bebidas,48,35,9,1680,1248
+2026-07-29,Latte,Bebidas,35,55,15,1925,1400
+2026-07-29,Frappé,Bebidas,20,65,20,1300,900
+2026-07-29,Té chai,Bebidas,10,50,12,500,380
+2026-07-29,Pan dulce,Panadería,44,22,8,968,616
+2026-07-29,Croissant,Panadería,20,38,14,760,480
+2026-07-29,Baguette de jamón,Alimentos,17,85,38,1445,799
+2026-07-29,Ensalada,Alimentos,10,95,42,950,530
+2026-07-30,Café americano,Bebidas,52,35,9,1820,1352
+2026-07-30,Latte,Bebidas,28,55,15,1540,1120
+2026-07-30,Frappé,Bebidas,14,65,20,910,630
+2026-07-30,Té chai,Bebidas,8,50,12,400,304
+2026-07-30,Pan dulce,Panadería,34,22,8,748,476
+2026-07-30,Croissant,Panadería,27,38,14,1026,648
+2026-07-30,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-07-30,Ensalada,Alimentos,9,95,42,855,477
+2026-07-31,Café americano,Bebidas,56,35,9,1960,1456
+2026-07-31,Latte,Bebidas,29,55,15,1595,1160
+2026-07-31,Frappé,Bebidas,13,65,20,845,585
+2026-07-31,Té chai,Bebidas,11,50,12,550,418
+2026-07-31,Pan dulce,Panadería,38,22,8,836,532
+2026-07-31,Croissant,Panadería,17,38,14,646,408
+2026-07-31,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-07-31,Ensalada,Alimentos,5,95,42,475,265
+2026-08-01,Café americano,Bebidas,50,35,9,1750,1300
+2026-08-01,Latte,Bebidas,35,55,15,1925,1400
+2026-08-01,Frappé,Bebidas,25,65,20,1625,1125
+2026-08-01,Té chai,Bebidas,14,50,12,700,532
+2026-08-01,Pan dulce,Panadería,44,22,8,968,616
+2026-08-01,Croissant,Panadería,22,38,14,836,528
+2026-08-01,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-08-01,Ensalada,Alimentos,8,95,42,760,424
+2026-08-02,Café americano,Bebidas,56,35,9,1960,1456
+2026-08-02,Latte,Bebidas,40,55,15,2200,1600
+2026-08-02,Frappé,Bebidas,15,65,20,975,675
+2026-08-02,Té chai,Bebidas,9,50,12,450,342
+2026-08-02,Pan dulce,Panadería,60,22,8,1320,840
+2026-08-02,Croissant,Panadería,20,38,14,760,480
+2026-08-02,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-08-02,Ensalada,Alimentos,17,95,42,1615,901
+2026-08-03,Café americano,Bebidas,38,35,9,1330,988
+2026-08-03,Latte,Bebidas,25,55,15,1375,1000
+2026-08-03,Frappé,Bebidas,15,65,20,975,675
+2026-08-03,Té chai,Bebidas,7,50,12,350,266
+2026-08-03,Pan dulce,Panadería,36,22,8,792,504
+2026-08-03,Croissant,Panadería,18,38,14,684,432
+2026-08-03,Baguette de jamón,Alimentos,17,85,38,1445,799
+2026-08-03,Ensalada,Alimentos,5,95,42,475,265
+2026-08-04,Café americano,Bebidas,38,35,9,1330,988
+2026-08-04,Latte,Bebidas,32,55,15,1760,1280
+2026-08-04,Frappé,Bebidas,12,65,20,780,540
+2026-08-04,Té chai,Bebidas,12,50,12,600,456
+2026-08-04,Pan dulce,Panadería,31,22,8,682,434
+2026-08-04,Croissant,Panadería,14,38,14,532,336
+2026-08-04,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-08-04,Ensalada,Alimentos,5,95,42,475,265
+2026-08-05,Café americano,Bebidas,42,35,9,1470,1092
+2026-08-05,Latte,Bebidas,33,55,15,1815,1320
+2026-08-05,Frappé,Bebidas,15,65,20,975,675
+2026-08-05,Té chai,Bebidas,11,50,12,550,418
+2026-08-05,Pan dulce,Panadería,41,22,8,902,574
+2026-08-05,Croissant,Panadería,13,38,14,494,312
+2026-08-05,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-08-05,Ensalada,Alimentos,2,95,42,190,106
+2026-08-06,Café americano,Bebidas,27,35,9,945,702
+2026-08-06,Latte,Bebidas,24,55,15,1320,960
+2026-08-06,Frappé,Bebidas,18,65,20,1170,810
+2026-08-06,Té chai,Bebidas,9,50,12,450,342
+2026-08-06,Pan dulce,Panadería,39,22,8,858,546
+2026-08-06,Croissant,Panadería,22,38,14,836,528
+2026-08-06,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-08-06,Ensalada,Alimentos,3,95,42,285,159
+2026-08-07,Café americano,Bebidas,40,35,9,1400,1040
+2026-08-07,Latte,Bebidas,47,55,15,2585,1880
+2026-08-07,Frappé,Bebidas,21,65,20,1365,945
+2026-08-07,Té chai,Bebidas,19,50,12,950,722
+2026-08-07,Pan dulce,Panadería,16,22,8,352,224
+2026-08-07,Croissant,Panadería,16,38,14,608,384
+2026-08-07,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-08-07,Ensalada,Alimentos,3,95,42,285,159
+2026-08-08,Café americano,Bebidas,48,35,9,1680,1248
+2026-08-08,Latte,Bebidas,29,55,15,1595,1160
+2026-08-08,Frappé,Bebidas,26,65,20,1690,1170
+2026-08-08,Té chai,Bebidas,20,50,12,1000,760
+2026-08-08,Pan dulce,Panadería,40,22,8,880,560
+2026-08-08,Croissant,Panadería,34,38,14,1292,816
+2026-08-08,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-08-08,Ensalada,Alimentos,8,95,42,760,424
+2026-08-09,Café americano,Bebidas,56,35,9,1960,1456
+2026-08-09,Latte,Bebidas,31,55,15,1705,1240
+2026-08-09,Frappé,Bebidas,21,65,20,1365,945
+2026-08-09,Té chai,Bebidas,12,50,12,600,456
+2026-08-09,Pan dulce,Panadería,46,22,8,1012,644
+2026-08-09,Croissant,Panadería,24,38,14,912,576
+2026-08-09,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-08-09,Ensalada,Alimentos,13,95,42,1235,689
+2026-08-10,Café americano,Bebidas,33,35,9,1155,858
+2026-08-10,Latte,Bebidas,28,55,15,1540,1120
+2026-08-10,Frappé,Bebidas,20,65,20,1300,900
+2026-08-10,Té chai,Bebidas,10,50,12,500,380
+2026-08-10,Pan dulce,Panadería,30,22,8,660,420
+2026-08-10,Croissant,Panadería,14,38,14,532,336
+2026-08-10,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-08-10,Ensalada,Alimentos,4,95,42,380,212
+2026-08-11,Café americano,Bebidas,42,35,9,1470,1092
+2026-08-11,Latte,Bebidas,28,55,15,1540,1120
+2026-08-11,Frappé,Bebidas,24,65,20,1560,1080
+2026-08-11,Té chai,Bebidas,12,50,12,600,456
+2026-08-11,Pan dulce,Panadería,38,22,8,836,532
+2026-08-11,Croissant,Panadería,21,38,14,798,504
+2026-08-11,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-08-11,Ensalada,Alimentos,5,95,42,475,265
+2026-08-12,Café americano,Bebidas,43,35,9,1505,1118
+2026-08-12,Latte,Bebidas,23,55,15,1265,920
+2026-08-12,Frappé,Bebidas,13,65,20,845,585
+2026-08-12,Té chai,Bebidas,12,50,12,600,456
+2026-08-12,Pan dulce,Panadería,26,22,8,572,364
+2026-08-12,Croissant,Panadería,19,38,14,722,456
+2026-08-12,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-08-12,Ensalada,Alimentos,10,95,42,950,530
+2026-08-13,Café americano,Bebidas,41,35,9,1435,1066
+2026-08-13,Latte,Bebidas,38,55,15,2090,1520
+2026-08-13,Frappé,Bebidas,21,65,20,1365,945
+2026-08-13,Té chai,Bebidas,10,50,12,500,380
+2026-08-13,Pan dulce,Panadería,35,22,8,770,490
+2026-08-13,Croissant,Panadería,19,38,14,722,456
+2026-08-13,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-08-13,Ensalada,Alimentos,7,95,42,665,371
+2026-08-14,Café americano,Bebidas,28,35,9,980,728
+2026-08-14,Latte,Bebidas,24,55,15,1320,960
+2026-08-14,Frappé,Bebidas,13,65,20,845,585
+2026-08-14,Té chai,Bebidas,10,50,12,500,380
+2026-08-14,Pan dulce,Panadería,36,22,8,792,504
+2026-08-14,Croissant,Panadería,11,38,14,418,264
+2026-08-14,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-08-14,Ensalada,Alimentos,2,95,42,190,106
+2026-08-15,Café americano,Bebidas,52,35,9,1820,1352
+2026-08-15,Latte,Bebidas,22,55,15,1210,880
+2026-08-15,Frappé,Bebidas,26,65,20,1690,1170
+2026-08-15,Té chai,Bebidas,17,50,12,850,646
+2026-08-15,Pan dulce,Panadería,49,22,8,1078,686
+2026-08-15,Croissant,Panadería,13,38,14,494,312
+2026-08-15,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-08-15,Ensalada,Alimentos,6,95,42,570,318
+2026-08-16,Café americano,Bebidas,50,35,9,1750,1300
+2026-08-16,Latte,Bebidas,32,55,15,1760,1280
+2026-08-16,Frappé,Bebidas,26,65,20,1690,1170
+2026-08-16,Té chai,Bebidas,12,50,12,600,456
+2026-08-16,Pan dulce,Panadería,47,22,8,1034,658
+2026-08-16,Croissant,Panadería,22,38,14,836,528
+2026-08-16,Baguette de jamón,Alimentos,22,85,38,1870,1034
+2026-08-16,Ensalada,Alimentos,11,95,42,1045,583
+2026-08-17,Café americano,Bebidas,41,35,9,1435,1066
+2026-08-17,Latte,Bebidas,29,55,15,1595,1160
+2026-08-17,Frappé,Bebidas,16,65,20,1040,720
+2026-08-17,Té chai,Bebidas,15,50,12,750,570
+2026-08-17,Pan dulce,Panadería,39,22,8,858,546
+2026-08-17,Croissant,Panadería,15,38,14,570,360
+2026-08-17,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-08-17,Ensalada,Alimentos,3,95,42,285,159
+2026-08-18,Café americano,Bebidas,46,35,9,1610,1196
+2026-08-18,Latte,Bebidas,29,55,15,1595,1160
+2026-08-18,Frappé,Bebidas,16,65,20,1040,720
+2026-08-18,Té chai,Bebidas,13,50,12,650,494
+2026-08-18,Pan dulce,Panadería,38,22,8,836,532
+2026-08-18,Croissant,Panadería,22,38,14,836,528
+2026-08-18,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-08-18,Ensalada,Alimentos,6,95,42,570,318
+2026-08-19,Café americano,Bebidas,38,35,9,1330,988
+2026-08-19,Latte,Bebidas,24,55,15,1320,960
+2026-08-19,Frappé,Bebidas,19,65,20,1235,855
+2026-08-19,Té chai,Bebidas,19,50,12,950,722
+2026-08-19,Pan dulce,Panadería,32,22,8,704,448
+2026-08-19,Croissant,Panadería,23,38,14,874,552
+2026-08-19,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-08-19,Ensalada,Alimentos,8,95,42,760,424
+2026-08-20,Café americano,Bebidas,32,35,9,1120,832
+2026-08-20,Latte,Bebidas,29,55,15,1595,1160
+2026-08-20,Frappé,Bebidas,24,65,20,1560,1080
+2026-08-20,Té chai,Bebidas,8,50,12,400,304
+2026-08-20,Pan dulce,Panadería,32,22,8,704,448
+2026-08-20,Croissant,Panadería,13,38,14,494,312
+2026-08-20,Baguette de jamón,Alimentos,3,85,38,255,141
+2026-08-20,Ensalada,Alimentos,7,95,42,665,371
+2026-08-21,Café americano,Bebidas,40,35,9,1400,1040
+2026-08-21,Latte,Bebidas,22,55,15,1210,880
+2026-08-21,Frappé,Bebidas,13,65,20,845,585
+2026-08-21,Té chai,Bebidas,8,50,12,400,304
+2026-08-21,Pan dulce,Panadería,36,22,8,792,504
+2026-08-21,Croissant,Panadería,17,38,14,646,408
+2026-08-21,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-08-21,Ensalada,Alimentos,4,95,42,380,212
+2026-08-22,Café americano,Bebidas,61,35,9,2135,1586
+2026-08-22,Latte,Bebidas,30,55,15,1650,1200
+2026-08-22,Frappé,Bebidas,20,65,20,1300,900
+2026-08-22,Té chai,Bebidas,19,50,12,950,722
+2026-08-22,Pan dulce,Panadería,53,22,8,1166,742
+2026-08-22,Croissant,Panadería,18,38,14,684,432
+2026-08-22,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-08-22,Ensalada,Alimentos,7,95,42,665,371
+2026-08-23,Café americano,Bebidas,56,35,9,1960,1456
+2026-08-23,Latte,Bebidas,45,55,15,2475,1800
+2026-08-23,Frappé,Bebidas,31,65,20,2015,1395
+2026-08-23,Té chai,Bebidas,8,50,12,400,304
+2026-08-23,Pan dulce,Panadería,40,22,8,880,560
+2026-08-23,Croissant,Panadería,21,38,14,798,504
+2026-08-23,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-08-23,Ensalada,Alimentos,6,95,42,570,318
+2026-08-24,Café americano,Bebidas,30,35,9,1050,780
+2026-08-24,Latte,Bebidas,35,55,15,1925,1400
+2026-08-24,Frappé,Bebidas,21,65,20,1365,945
+2026-08-24,Té chai,Bebidas,11,50,12,550,418
+2026-08-24,Pan dulce,Panadería,34,22,8,748,476
+2026-08-24,Croissant,Panadería,13,38,14,494,312
+2026-08-24,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-08-24,Ensalada,Alimentos,8,95,42,760,424
+2026-08-25,Café americano,Bebidas,33,35,9,1155,858
+2026-08-25,Latte,Bebidas,29,55,15,1595,1160
+2026-08-25,Frappé,Bebidas,22,65,20,1430,990
+2026-08-25,Té chai,Bebidas,10,50,12,500,380
+2026-08-25,Pan dulce,Panadería,35,22,8,770,490
+2026-08-25,Croissant,Panadería,13,38,14,494,312
+2026-08-25,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-08-25,Ensalada,Alimentos,6,95,42,570,318
+2026-08-26,Café americano,Bebidas,33,35,9,1155,858
+2026-08-26,Latte,Bebidas,32,55,15,1760,1280
+2026-08-26,Frappé,Bebidas,24,65,20,1560,1080
+2026-08-26,Té chai,Bebidas,8,50,12,400,304
+2026-08-26,Pan dulce,Panadería,38,22,8,836,532
+2026-08-26,Croissant,Panadería,16,38,14,608,384
+2026-08-26,Baguette de jamón,Alimentos,8,85,38,680,376
+2026-08-26,Ensalada,Alimentos,8,95,42,760,424
+2026-08-27,Café americano,Bebidas,44,35,9,1540,1144
+2026-08-27,Latte,Bebidas,28,55,15,1540,1120
+2026-08-27,Frappé,Bebidas,20,65,20,1300,900
+2026-08-27,Té chai,Bebidas,8,50,12,400,304
+2026-08-27,Pan dulce,Panadería,28,22,8,616,392
+2026-08-27,Croissant,Panadería,12,38,14,456,288
+2026-08-27,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-08-27,Ensalada,Alimentos,2,95,42,190,106
+2026-08-28,Café americano,Bebidas,38,35,9,1330,988
+2026-08-28,Latte,Bebidas,28,55,15,1540,1120
+2026-08-28,Frappé,Bebidas,12,65,20,780,540
+2026-08-28,Té chai,Bebidas,17,50,12,850,646
+2026-08-28,Pan dulce,Panadería,36,22,8,792,504
+2026-08-28,Croissant,Panadería,16,38,14,608,384
+2026-08-28,Baguette de jamón,Alimentos,7,85,38,595,329
+2026-08-28,Ensalada,Alimentos,7,95,42,665,371
+2026-08-29,Café americano,Bebidas,66,35,9,2310,1716
+2026-08-29,Latte,Bebidas,29,55,15,1595,1160
+2026-08-29,Frappé,Bebidas,21,65,20,1365,945
+2026-08-29,Té chai,Bebidas,7,50,12,350,266
+2026-08-29,Pan dulce,Panadería,58,22,8,1276,812
+2026-08-29,Croissant,Panadería,18,38,14,684,432
+2026-08-29,Baguette de jamón,Alimentos,17,85,38,1445,799
+2026-08-29,Ensalada,Alimentos,13,95,42,1235,689
+2026-08-30,Café americano,Bebidas,54,35,9,1890,1404
+2026-08-30,Latte,Bebidas,43,55,15,2365,1720
+2026-08-30,Frappé,Bebidas,22,65,20,1430,990
+2026-08-30,Té chai,Bebidas,15,50,12,750,570
+2026-08-30,Pan dulce,Panadería,45,22,8,990,630
+2026-08-30,Croissant,Panadería,19,38,14,722,456
+2026-08-30,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-08-30,Ensalada,Alimentos,5,95,42,475,265
+2026-08-31,Café americano,Bebidas,40,35,9,1400,1040
+2026-08-31,Latte,Bebidas,35,55,15,1925,1400
+2026-08-31,Frappé,Bebidas,12,65,20,780,540
+2026-08-31,Té chai,Bebidas,11,50,12,550,418
+2026-08-31,Pan dulce,Panadería,32,22,8,704,448
+2026-08-31,Croissant,Panadería,18,38,14,684,432
+2026-08-31,Baguette de jamón,Alimentos,5,85,38,425,235
+2026-08-31,Ensalada,Alimentos,5,95,42,475,265
+2026-09-01,Café americano,Bebidas,34,35,9,1190,884
+2026-09-01,Latte,Bebidas,33,55,15,1815,1320
+2026-09-01,Frappé,Bebidas,13,65,20,845,585
+2026-09-01,Té chai,Bebidas,6,50,12,300,228
+2026-09-01,Pan dulce,Panadería,40,22,8,880,560
+2026-09-01,Croissant,Panadería,18,38,14,684,432
+2026-09-01,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-09-01,Ensalada,Alimentos,10,95,42,950,530
+2026-09-02,Café americano,Bebidas,47,35,9,1645,1222
+2026-09-02,Latte,Bebidas,31,55,15,1705,1240
+2026-09-02,Frappé,Bebidas,16,65,20,1040,720
+2026-09-02,Té chai,Bebidas,9,50,12,450,342
+2026-09-02,Pan dulce,Panadería,30,22,8,660,420
+2026-09-02,Croissant,Panadería,17,38,14,646,408
+2026-09-02,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-09-02,Ensalada,Alimentos,7,95,42,665,371
+2026-09-03,Café americano,Bebidas,39,35,9,1365,1014
+2026-09-03,Latte,Bebidas,31,55,15,1705,1240
+2026-09-03,Frappé,Bebidas,22,65,20,1430,990
+2026-09-03,Té chai,Bebidas,7,50,12,350,266
+2026-09-03,Pan dulce,Panadería,34,22,8,748,476
+2026-09-03,Croissant,Panadería,21,38,14,798,504
+2026-09-03,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-09-03,Ensalada,Alimentos,4,95,42,380,212
+2026-09-04,Café americano,Bebidas,43,35,9,1505,1118
+2026-09-04,Latte,Bebidas,25,55,15,1375,1000
+2026-09-04,Frappé,Bebidas,23,65,20,1495,1035
+2026-09-04,Té chai,Bebidas,12,50,12,600,456
+2026-09-04,Pan dulce,Panadería,25,22,8,550,350
+2026-09-04,Croissant,Panadería,16,38,14,608,384
+2026-09-04,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-09-04,Ensalada,Alimentos,10,95,42,950,530
+2026-09-05,Café americano,Bebidas,55,35,9,1925,1430
+2026-09-05,Latte,Bebidas,50,55,15,2750,2000
+2026-09-05,Frappé,Bebidas,21,65,20,1365,945
+2026-09-05,Té chai,Bebidas,16,50,12,800,608
+2026-09-05,Pan dulce,Panadería,36,22,8,792,504
+2026-09-05,Croissant,Panadería,32,38,14,1216,768
+2026-09-05,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-09-05,Ensalada,Alimentos,12,95,42,1140,636
+2026-09-06,Café americano,Bebidas,59,35,9,2065,1534
+2026-09-06,Latte,Bebidas,31,55,15,1705,1240
+2026-09-06,Frappé,Bebidas,26,65,20,1690,1170
+2026-09-06,Té chai,Bebidas,12,50,12,600,456
+2026-09-06,Pan dulce,Panadería,40,22,8,880,560
+2026-09-06,Croissant,Panadería,19,38,14,722,456
+2026-09-06,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-09-06,Ensalada,Alimentos,7,95,42,665,371
+2026-09-07,Café americano,Bebidas,41,35,9,1435,1066
+2026-09-07,Latte,Bebidas,29,55,15,1595,1160
+2026-09-07,Frappé,Bebidas,20,65,20,1300,900
+2026-09-07,Té chai,Bebidas,8,50,12,400,304
+2026-09-07,Pan dulce,Panadería,40,22,8,880,560
+2026-09-07,Croissant,Panadería,20,38,14,760,480
+2026-09-07,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-09-07,Ensalada,Alimentos,6,95,42,570,318
+2026-09-08,Café americano,Bebidas,42,35,9,1470,1092
+2026-09-08,Latte,Bebidas,24,55,15,1320,960
+2026-09-08,Frappé,Bebidas,15,65,20,975,675
+2026-09-08,Té chai,Bebidas,12,50,12,600,456
+2026-09-08,Pan dulce,Panadería,42,22,8,924,588
+2026-09-08,Croissant,Panadería,16,38,14,608,384
+2026-09-08,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-09-08,Ensalada,Alimentos,5,95,42,475,265
+2026-09-09,Café americano,Bebidas,40,35,9,1400,1040
+2026-09-09,Latte,Bebidas,27,55,15,1485,1080
+2026-09-09,Frappé,Bebidas,13,65,20,845,585
+2026-09-09,Té chai,Bebidas,12,50,12,600,456
+2026-09-09,Pan dulce,Panadería,21,22,8,462,294
+2026-09-09,Croissant,Panadería,9,38,14,342,216
+2026-09-09,Baguette de jamón,Alimentos,7,85,38,595,329
+2026-09-09,Ensalada,Alimentos,5,95,42,475,265
+2026-09-10,Café americano,Bebidas,44,35,9,1540,1144
+2026-09-10,Latte,Bebidas,26,55,15,1430,1040
+2026-09-10,Frappé,Bebidas,14,65,20,910,630
+2026-09-10,Té chai,Bebidas,12,50,12,600,456
+2026-09-10,Pan dulce,Panadería,45,22,8,990,630
+2026-09-10,Croissant,Panadería,11,38,14,418,264
+2026-09-10,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-09-10,Ensalada,Alimentos,8,95,42,760,424
+2026-09-11,Café americano,Bebidas,42,35,9,1470,1092
+2026-09-11,Latte,Bebidas,28,55,15,1540,1120
+2026-09-11,Frappé,Bebidas,17,65,20,1105,765
+2026-09-11,Té chai,Bebidas,14,50,12,700,532
+2026-09-11,Pan dulce,Panadería,46,22,8,1012,644
+2026-09-11,Croissant,Panadería,18,38,14,684,432
+2026-09-11,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-09-11,Ensalada,Alimentos,4,95,42,380,212
+2026-09-12,Café americano,Bebidas,58,35,9,2030,1508
+2026-09-12,Latte,Bebidas,39,55,15,2145,1560
+2026-09-12,Frappé,Bebidas,19,65,20,1235,855
+2026-09-12,Té chai,Bebidas,11,50,12,550,418
+2026-09-12,Pan dulce,Panadería,41,22,8,902,574
+2026-09-12,Croissant,Panadería,23,38,14,874,552
+2026-09-12,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-09-12,Ensalada,Alimentos,10,95,42,950,530
+2026-09-13,Café americano,Bebidas,62,35,9,2170,1612
+2026-09-13,Latte,Bebidas,35,55,15,1925,1400
+2026-09-13,Frappé,Bebidas,18,65,20,1170,810
+2026-09-13,Té chai,Bebidas,16,50,12,800,608
+2026-09-13,Pan dulce,Panadería,39,22,8,858,546
+2026-09-13,Croissant,Panadería,22,38,14,836,528
+2026-09-13,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-09-13,Ensalada,Alimentos,9,95,42,855,477
+2026-09-14,Café americano,Bebidas,38,35,9,1330,988
+2026-09-14,Latte,Bebidas,32,55,15,1760,1280
+2026-09-14,Frappé,Bebidas,20,65,20,1300,900
+2026-09-14,Té chai,Bebidas,3,50,12,150,114
+2026-09-14,Pan dulce,Panadería,27,22,8,594,378
+2026-09-14,Croissant,Panadería,13,38,14,494,312
+2026-09-14,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-09-14,Ensalada,Alimentos,8,95,42,760,424
+2026-09-15,Café americano,Bebidas,35,35,9,1225,910
+2026-09-15,Latte,Bebidas,31,55,15,1705,1240
+2026-09-15,Frappé,Bebidas,20,65,20,1300,900
+2026-09-15,Té chai,Bebidas,8,50,12,400,304
+2026-09-15,Pan dulce,Panadería,33,22,8,726,462
+2026-09-15,Croissant,Panadería,16,38,14,608,384
+2026-09-15,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-09-15,Ensalada,Alimentos,3,95,42,285,159
+2026-09-16,Café americano,Bebidas,48,35,9,1680,1248
+2026-09-16,Latte,Bebidas,28,55,15,1540,1120
+2026-09-16,Frappé,Bebidas,23,65,20,1495,1035
+2026-09-16,Té chai,Bebidas,9,50,12,450,342
+2026-09-16,Pan dulce,Panadería,34,22,8,748,476
+2026-09-16,Croissant,Panadería,12,38,14,456,288
+2026-09-16,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-09-16,Ensalada,Alimentos,11,95,42,1045,583
+2026-09-17,Café americano,Bebidas,33,35,9,1155,858
+2026-09-17,Latte,Bebidas,27,55,15,1485,1080
+2026-09-17,Frappé,Bebidas,18,65,20,1170,810
+2026-09-17,Té chai,Bebidas,10,50,12,500,380
+2026-09-17,Pan dulce,Panadería,37,22,8,814,518
+2026-09-17,Croissant,Panadería,17,38,14,646,408
+2026-09-17,Baguette de jamón,Alimentos,8,85,38,680,376
+2026-09-17,Ensalada,Alimentos,2,95,42,190,106
+2026-09-18,Café americano,Bebidas,29,35,9,1015,754
+2026-09-18,Latte,Bebidas,27,55,15,1485,1080
+2026-09-18,Frappé,Bebidas,14,65,20,910,630
+2026-09-18,Té chai,Bebidas,12,50,12,600,456
+2026-09-18,Pan dulce,Panadería,39,22,8,858,546
+2026-09-18,Croissant,Panadería,13,38,14,494,312
+2026-09-18,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-09-18,Ensalada,Alimentos,7,95,42,665,371
+2026-09-19,Café americano,Bebidas,52,35,9,1820,1352
+2026-09-19,Latte,Bebidas,35,55,15,1925,1400
+2026-09-19,Frappé,Bebidas,27,65,20,1755,1215
+2026-09-19,Té chai,Bebidas,21,50,12,1050,798
+2026-09-19,Pan dulce,Panadería,46,22,8,1012,644
+2026-09-19,Croissant,Panadería,23,38,14,874,552
+2026-09-19,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-09-19,Ensalada,Alimentos,6,95,42,570,318
+2026-09-20,Café americano,Bebidas,50,35,9,1750,1300
+2026-09-20,Latte,Bebidas,39,55,15,2145,1560
+2026-09-20,Frappé,Bebidas,20,65,20,1300,900
+2026-09-20,Té chai,Bebidas,8,50,12,400,304
+2026-09-20,Pan dulce,Panadería,48,22,8,1056,672
+2026-09-20,Croissant,Panadería,28,38,14,1064,672
+2026-09-20,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-09-20,Ensalada,Alimentos,9,95,42,855,477
+2026-09-21,Café americano,Bebidas,38,35,9,1330,988
+2026-09-21,Latte,Bebidas,31,55,15,1705,1240
+2026-09-21,Frappé,Bebidas,18,65,20,1170,810
+2026-09-21,Té chai,Bebidas,11,50,12,550,418
+2026-09-21,Pan dulce,Panadería,33,22,8,726,462
+2026-09-21,Croissant,Panadería,19,38,14,722,456
+2026-09-21,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-09-21,Ensalada,Alimentos,10,95,42,950,530
+2026-09-22,Café americano,Bebidas,39,35,9,1365,1014
+2026-09-22,Latte,Bebidas,24,55,15,1320,960
+2026-09-22,Frappé,Bebidas,15,65,20,975,675
+2026-09-22,Té chai,Bebidas,9,50,12,450,342
+2026-09-22,Pan dulce,Panadería,34,22,8,748,476
+2026-09-22,Croissant,Panadería,18,38,14,684,432
+2026-09-22,Baguette de jamón,Alimentos,9,85,38,765,423
+2026-09-22,Ensalada,Alimentos,9,95,42,855,477
+2026-09-23,Café americano,Bebidas,44,35,9,1540,1144
+2026-09-23,Latte,Bebidas,40,55,15,2200,1600
+2026-09-23,Frappé,Bebidas,14,65,20,910,630
+2026-09-23,Té chai,Bebidas,15,50,12,750,570
+2026-09-23,Pan dulce,Panadería,46,22,8,1012,644
+2026-09-23,Croissant,Panadería,18,38,14,684,432
+2026-09-23,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-09-23,Ensalada,Alimentos,3,95,42,285,159
+2026-09-24,Café americano,Bebidas,38,35,9,1330,988
+2026-09-24,Latte,Bebidas,31,55,15,1705,1240
+2026-09-24,Frappé,Bebidas,22,65,20,1430,990
+2026-09-24,Té chai,Bebidas,13,50,12,650,494
+2026-09-24,Pan dulce,Panadería,33,22,8,726,462
+2026-09-24,Croissant,Panadería,24,38,14,912,576
+2026-09-24,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-09-24,Ensalada,Alimentos,6,95,42,570,318
+2026-09-25,Café americano,Bebidas,37,35,9,1295,962
+2026-09-25,Latte,Bebidas,29,55,15,1595,1160
+2026-09-25,Frappé,Bebidas,18,65,20,1170,810
+2026-09-25,Té chai,Bebidas,6,50,12,300,228
+2026-09-25,Pan dulce,Panadería,45,22,8,990,630
+2026-09-25,Croissant,Panadería,13,38,14,494,312
+2026-09-25,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-09-25,Ensalada,Alimentos,2,95,42,190,106
+2026-09-26,Café americano,Bebidas,58,35,9,2030,1508
+2026-09-26,Latte,Bebidas,42,55,15,2310,1680
+2026-09-26,Frappé,Bebidas,20,65,20,1300,900
+2026-09-26,Té chai,Bebidas,16,50,12,800,608
+2026-09-26,Pan dulce,Panadería,51,22,8,1122,714
+2026-09-26,Croissant,Panadería,20,38,14,760,480
+2026-09-26,Baguette de jamón,Alimentos,22,85,38,1870,1034
+2026-09-26,Ensalada,Alimentos,6,95,42,570,318
+2026-09-27,Café americano,Bebidas,52,35,9,1820,1352
+2026-09-27,Latte,Bebidas,39,55,15,2145,1560
+2026-09-27,Frappé,Bebidas,20,65,20,1300,900
+2026-09-27,Té chai,Bebidas,14,50,12,700,532
+2026-09-27,Pan dulce,Panadería,47,22,8,1034,658
+2026-09-27,Croissant,Panadería,24,38,14,912,576
+2026-09-27,Baguette de jamón,Alimentos,17,85,38,1445,799
+2026-09-27,Ensalada,Alimentos,10,95,42,950,530
+2026-09-28,Café americano,Bebidas,42,35,9,1470,1092
+2026-09-28,Latte,Bebidas,33,55,15,1815,1320
+2026-09-28,Frappé,Bebidas,18,65,20,1170,810
+2026-09-28,Té chai,Bebidas,12,50,12,600,456
+2026-09-28,Pan dulce,Panadería,44,22,8,968,616
+2026-09-28,Croissant,Panadería,16,38,14,608,384
+2026-09-28,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-09-28,Ensalada,Alimentos,8,95,42,760,424
+2026-09-29,Café americano,Bebidas,38,35,9,1330,988
+2026-09-29,Latte,Bebidas,29,55,15,1595,1160
+2026-09-29,Frappé,Bebidas,15,65,20,975,675
+2026-09-29,Té chai,Bebidas,11,50,12,550,418
+2026-09-29,Pan dulce,Panadería,36,22,8,792,504
+2026-09-29,Croissant,Panadería,15,38,14,570,360
+2026-09-29,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-09-29,Ensalada,Alimentos,11,95,42,1045,583
+2026-09-30,Café americano,Bebidas,43,35,9,1505,1118
+2026-09-30,Latte,Bebidas,28,55,15,1540,1120
+2026-09-30,Frappé,Bebidas,15,65,20,975,675
+2026-09-30,Té chai,Bebidas,14,50,12,700,532
+2026-09-30,Pan dulce,Panadería,26,22,8,572,364
+2026-09-30,Croissant,Panadería,21,38,14,798,504
+2026-09-30,Baguette de jamón,Alimentos,22,85,38,1870,1034
+2026-09-30,Ensalada,Alimentos,5,95,42,475,265
+2026-10-01,Café americano,Bebidas,43,35,9,1505,1118
+2026-10-01,Latte,Bebidas,33,55,15,1815,1320
+2026-10-01,Frappé,Bebidas,13,65,20,845,585
+2026-10-01,Té chai,Bebidas,8,50,12,400,304
+2026-10-01,Pan dulce,Panadería,33,22,8,726,462
+2026-10-01,Croissant,Panadería,18,38,14,684,432
+2026-10-01,Baguette de jamón,Alimentos,6,85,38,510,282
+2026-10-01,Ensalada,Alimentos,9,95,42,855,477
+2026-10-02,Café americano,Bebidas,47,35,9,1645,1222
+2026-10-02,Latte,Bebidas,28,55,15,1540,1120
+2026-10-02,Frappé,Bebidas,18,65,20,1170,810
+2026-10-02,Té chai,Bebidas,9,50,12,450,342
+2026-10-02,Pan dulce,Panadería,41,22,8,902,574
+2026-10-02,Croissant,Panadería,15,38,14,570,360
+2026-10-02,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-10-02,Ensalada,Alimentos,7,95,42,665,371
+2026-10-03,Café americano,Bebidas,59,35,9,2065,1534
+2026-10-03,Latte,Bebidas,49,55,15,2695,1960
+2026-10-03,Frappé,Bebidas,31,65,20,2015,1395
+2026-10-03,Té chai,Bebidas,14,50,12,700,532
+2026-10-03,Pan dulce,Panadería,59,22,8,1298,826
+2026-10-03,Croissant,Panadería,26,38,14,988,624
+2026-10-03,Baguette de jamón,Alimentos,17,85,38,1445,799
+2026-10-03,Ensalada,Alimentos,12,95,42,1140,636
+2026-10-04,Café americano,Bebidas,55,35,9,1925,1430
+2026-10-04,Latte,Bebidas,40,55,15,2200,1600
+2026-10-04,Frappé,Bebidas,38,65,20,2470,1710
+2026-10-04,Té chai,Bebidas,9,50,12,450,342
+2026-10-04,Pan dulce,Panadería,54,22,8,1188,756
+2026-10-04,Croissant,Panadería,25,38,14,950,600
+2026-10-04,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-10-04,Ensalada,Alimentos,7,95,42,665,371
+2026-10-05,Café americano,Bebidas,33,35,9,1155,858
+2026-10-05,Latte,Bebidas,25,55,15,1375,1000
+2026-10-05,Frappé,Bebidas,21,65,20,1365,945
+2026-10-05,Té chai,Bebidas,12,50,12,600,456
+2026-10-05,Pan dulce,Panadería,37,22,8,814,518
+2026-10-05,Croissant,Panadería,20,38,14,760,480
+2026-10-05,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-10-05,Ensalada,Alimentos,7,95,42,665,371
+2026-10-06,Café americano,Bebidas,38,35,9,1330,988
+2026-10-06,Latte,Bebidas,36,55,15,1980,1440
+2026-10-06,Frappé,Bebidas,20,65,20,1300,900
+2026-10-06,Té chai,Bebidas,13,50,12,650,494
+2026-10-06,Pan dulce,Panadería,48,22,8,1056,672
+2026-10-06,Croissant,Panadería,17,38,14,646,408
+2026-10-06,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-10-06,Ensalada,Alimentos,1,95,42,95,53
+2026-10-07,Café americano,Bebidas,47,35,9,1645,1222
+2026-10-07,Latte,Bebidas,21,55,15,1155,840
+2026-10-07,Frappé,Bebidas,18,65,20,1170,810
+2026-10-07,Té chai,Bebidas,10,50,12,500,380
+2026-10-07,Pan dulce,Panadería,43,22,8,946,602
+2026-10-07,Croissant,Panadería,9,38,14,342,216
+2026-10-07,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-10-07,Ensalada,Alimentos,4,95,42,380,212
+2026-10-08,Café americano,Bebidas,38,35,9,1330,988
+2026-10-08,Latte,Bebidas,32,55,15,1760,1280
+2026-10-08,Frappé,Bebidas,13,65,20,845,585
+2026-10-08,Té chai,Bebidas,12,50,12,600,456
+2026-10-08,Pan dulce,Panadería,24,22,8,528,336
+2026-10-08,Croissant,Panadería,18,38,14,684,432
+2026-10-08,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-10-08,Ensalada,Alimentos,6,95,42,570,318
+2026-10-09,Café americano,Bebidas,36,35,9,1260,936
+2026-10-09,Latte,Bebidas,27,55,15,1485,1080
+2026-10-09,Frappé,Bebidas,18,65,20,1170,810
+2026-10-09,Té chai,Bebidas,5,50,12,250,190
+2026-10-09,Pan dulce,Panadería,31,22,8,682,434
+2026-10-09,Croissant,Panadería,16,38,14,608,384
+2026-10-09,Baguette de jamón,Alimentos,5,85,38,425,235
+2026-10-09,Ensalada,Alimentos,6,95,42,570,318
+2026-10-10,Café americano,Bebidas,44,35,9,1540,1144
+2026-10-10,Latte,Bebidas,32,55,15,1760,1280
+2026-10-10,Frappé,Bebidas,24,65,20,1560,1080
+2026-10-10,Té chai,Bebidas,13,50,12,650,494
+2026-10-10,Pan dulce,Panadería,59,22,8,1298,826
+2026-10-10,Croissant,Panadería,24,38,14,912,576
+2026-10-10,Baguette de jamón,Alimentos,18,85,38,1530,846
+2026-10-10,Ensalada,Alimentos,7,95,42,665,371
+2026-10-11,Café americano,Bebidas,58,35,9,2030,1508
+2026-10-11,Latte,Bebidas,41,55,15,2255,1640
+2026-10-11,Frappé,Bebidas,26,65,20,1690,1170
+2026-10-11,Té chai,Bebidas,18,50,12,900,684
+2026-10-11,Pan dulce,Panadería,38,22,8,836,532
+2026-10-11,Croissant,Panadería,18,38,14,684,432
+2026-10-11,Baguette de jamón,Alimentos,21,85,38,1785,987
+2026-10-11,Ensalada,Alimentos,2,95,42,190,106
+2026-10-12,Café americano,Bebidas,46,35,9,1610,1196
+2026-10-12,Latte,Bebidas,22,55,15,1210,880
+2026-10-12,Frappé,Bebidas,13,65,20,845,585
+2026-10-12,Té chai,Bebidas,8,50,12,400,304
+2026-10-12,Pan dulce,Panadería,29,22,8,638,406
+2026-10-12,Croissant,Panadería,16,38,14,608,384
+2026-10-12,Baguette de jamón,Alimentos,7,85,38,595,329
+2026-10-12,Ensalada,Alimentos,3,95,42,285,159
+2026-10-13,Café americano,Bebidas,46,35,9,1610,1196
+2026-10-13,Latte,Bebidas,23,55,15,1265,920
+2026-10-13,Frappé,Bebidas,18,65,20,1170,810
+2026-10-13,Té chai,Bebidas,13,50,12,650,494
+2026-10-13,Pan dulce,Panadería,39,22,8,858,546
+2026-10-13,Croissant,Panadería,16,38,14,608,384
+2026-10-13,Baguette de jamón,Alimentos,7,85,38,595,329
+2026-10-13,Ensalada,Alimentos,6,95,42,570,318
+2026-10-14,Café americano,Bebidas,37,35,9,1295,962
+2026-10-14,Latte,Bebidas,30,55,15,1650,1200
+2026-10-14,Frappé,Bebidas,20,65,20,1300,900
+2026-10-14,Té chai,Bebidas,12,50,12,600,456
+2026-10-14,Pan dulce,Panadería,33,22,8,726,462
+2026-10-14,Croissant,Panadería,16,38,14,608,384
+2026-10-14,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-10-14,Ensalada,Alimentos,4,95,42,380,212
+2026-10-15,Café americano,Bebidas,38,35,9,1330,988
+2026-10-15,Latte,Bebidas,29,55,15,1595,1160
+2026-10-15,Frappé,Bebidas,15,65,20,975,675
+2026-10-15,Té chai,Bebidas,9,50,12,450,342
+2026-10-15,Pan dulce,Panadería,36,22,8,792,504
+2026-10-15,Croissant,Panadería,18,38,14,684,432
+2026-10-15,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-10-15,Ensalada,Alimentos,7,95,42,665,371
+2026-10-16,Café americano,Bebidas,44,35,9,1540,1144
+2026-10-16,Latte,Bebidas,30,55,15,1650,1200
+2026-10-16,Frappé,Bebidas,16,65,20,1040,720
+2026-10-16,Té chai,Bebidas,8,50,12,400,304
+2026-10-16,Pan dulce,Panadería,36,22,8,792,504
+2026-10-16,Croissant,Panadería,16,38,14,608,384
+2026-10-16,Baguette de jamón,Alimentos,7,85,38,595,329
+2026-10-16,Ensalada,Alimentos,3,95,42,285,159
+2026-10-17,Café americano,Bebidas,61,35,9,2135,1586
+2026-10-17,Latte,Bebidas,51,55,15,2805,2040
+2026-10-17,Frappé,Bebidas,23,65,20,1495,1035
+2026-10-17,Té chai,Bebidas,15,50,12,750,570
+2026-10-17,Pan dulce,Panadería,34,22,8,748,476
+2026-10-17,Croissant,Panadería,14,38,14,532,336
+2026-10-17,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-10-17,Ensalada,Alimentos,6,95,42,570,318
+2026-10-18,Café americano,Bebidas,56,35,9,1960,1456
+2026-10-18,Latte,Bebidas,39,55,15,2145,1560
+2026-10-18,Frappé,Bebidas,26,65,20,1690,1170
+2026-10-18,Té chai,Bebidas,9,50,12,450,342
+2026-10-18,Pan dulce,Panadería,49,22,8,1078,686
+2026-10-18,Croissant,Panadería,17,38,14,646,408
+2026-10-18,Baguette de jamón,Alimentos,26,85,38,2210,1222
+2026-10-18,Ensalada,Alimentos,6,95,42,570,318
+2026-10-19,Café americano,Bebidas,30,35,9,1050,780
+2026-10-19,Latte,Bebidas,26,55,15,1430,1040
+2026-10-19,Frappé,Bebidas,19,65,20,1235,855
+2026-10-19,Té chai,Bebidas,14,50,12,700,532
+2026-10-19,Pan dulce,Panadería,28,22,8,616,392
+2026-10-19,Croissant,Panadería,18,38,14,684,432
+2026-10-19,Baguette de jamón,Alimentos,12,85,38,1020,564
+2026-10-19,Ensalada,Alimentos,3,95,42,285,159
+2026-10-20,Café americano,Bebidas,46,35,9,1610,1196
+2026-10-20,Latte,Bebidas,32,55,15,1760,1280
+2026-10-20,Frappé,Bebidas,17,65,20,1105,765
+2026-10-20,Té chai,Bebidas,7,50,12,350,266
+2026-10-20,Pan dulce,Panadería,32,22,8,704,448
+2026-10-20,Croissant,Panadería,20,38,14,760,480
+2026-10-20,Baguette de jamón,Alimentos,19,85,38,1615,893
+2026-10-20,Ensalada,Alimentos,7,95,42,665,371
+2026-10-21,Café americano,Bebidas,39,35,9,1365,1014
+2026-10-21,Latte,Bebidas,28,55,15,1540,1120
+2026-10-21,Frappé,Bebidas,23,65,20,1495,1035
+2026-10-21,Té chai,Bebidas,9,50,12,450,342
+2026-10-21,Pan dulce,Panadería,34,22,8,748,476
+2026-10-21,Croissant,Panadería,14,38,14,532,336
+2026-10-21,Baguette de jamón,Alimentos,13,85,38,1105,611
+2026-10-21,Ensalada,Alimentos,5,95,42,475,265
+2026-10-22,Café americano,Bebidas,39,35,9,1365,1014
+2026-10-22,Latte,Bebidas,21,55,15,1155,840
+2026-10-22,Frappé,Bebidas,22,65,20,1430,990
+2026-10-22,Té chai,Bebidas,9,50,12,450,342
+2026-10-22,Pan dulce,Panadería,31,22,8,682,434
+2026-10-22,Croissant,Panadería,16,38,14,608,384
+2026-10-22,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-10-23,Café americano,Bebidas,42,35,9,1470,1092
+2026-10-23,Latte,Bebidas,26,55,15,1430,1040
+2026-10-23,Frappé,Bebidas,19,65,20,1235,855
+2026-10-23,Té chai,Bebidas,6,50,12,300,228
+2026-10-23,Pan dulce,Panadería,32,22,8,704,448
+2026-10-23,Croissant,Panadería,16,38,14,608,384
+2026-10-23,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-10-23,Ensalada,Alimentos,2,95,42,190,106
+2026-10-24,Café americano,Bebidas,59,35,9,2065,1534
+2026-10-24,Latte,Bebidas,38,55,15,2090,1520
+2026-10-24,Frappé,Bebidas,26,65,20,1690,1170
+2026-10-24,Té chai,Bebidas,15,50,12,750,570
+2026-10-24,Pan dulce,Panadería,57,22,8,1254,798
+2026-10-24,Croissant,Panadería,16,38,14,608,384
+2026-10-24,Baguette de jamón,Alimentos,15,85,38,1275,705
+2026-10-24,Ensalada,Alimentos,8,95,42,760,424
+2026-10-25,Café americano,Bebidas,59,35,9,2065,1534
+2026-10-25,Latte,Bebidas,39,55,15,2145,1560
+2026-10-25,Frappé,Bebidas,30,65,20,1950,1350
+2026-10-25,Té chai,Bebidas,12,50,12,600,456
+2026-10-25,Pan dulce,Panadería,54,22,8,1188,756
+2026-10-25,Croissant,Panadería,21,38,14,798,504
+2026-10-25,Baguette de jamón,Alimentos,16,85,38,1360,752
+2026-10-25,Ensalada,Alimentos,5,95,42,475,265
+2026-10-26,Café americano,Bebidas,49,35,9,1715,1274
+2026-10-26,Latte,Bebidas,29,55,15,1595,1160
+2026-10-26,Frappé,Bebidas,8,65,20,520,360
+2026-10-26,Té chai,Bebidas,6,50,12,300,228
+2026-10-26,Pan dulce,Panadería,37,22,8,814,518
+2026-10-26,Croissant,Panadería,8,38,14,304,192
+2026-10-26,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-10-26,Ensalada,Alimentos,11,95,42,1045,583
+2026-10-27,Café americano,Bebidas,46,35,9,1610,1196
+2026-10-27,Latte,Bebidas,30,55,15,1650,1200
+2026-10-27,Frappé,Bebidas,19,65,20,1235,855
+2026-10-27,Té chai,Bebidas,8,50,12,400,304
+2026-10-27,Pan dulce,Panadería,32,22,8,704,448
+2026-10-27,Croissant,Panadería,18,38,14,684,432
+2026-10-27,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-10-27,Ensalada,Alimentos,4,95,42,380,212
+2026-10-28,Café americano,Bebidas,35,35,9,1225,910
+2026-10-28,Latte,Bebidas,28,55,15,1540,1120
+2026-10-28,Frappé,Bebidas,20,65,20,1300,900
+2026-10-28,Té chai,Bebidas,6,50,12,300,228
+2026-10-28,Pan dulce,Panadería,30,22,8,660,420
+2026-10-28,Croissant,Panadería,15,38,14,570,360
+2026-10-28,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-10-28,Ensalada,Alimentos,9,95,42,855,477
+2026-10-29,Café americano,Bebidas,40,35,9,1400,1040
+2026-10-29,Latte,Bebidas,27,55,15,1485,1080
+2026-10-29,Frappé,Bebidas,13,65,20,845,585
+2026-10-29,Té chai,Bebidas,11,50,12,550,418
+2026-10-29,Pan dulce,Panadería,43,22,8,946,602
+2026-10-29,Croissant,Panadería,13,38,14,494,312
+2026-10-29,Baguette de jamón,Alimentos,10,85,38,850,470
+2026-10-29,Ensalada,Alimentos,4,95,42,380,212
+2026-10-30,Café americano,Bebidas,44,35,9,1540,1144
+2026-10-30,Latte,Bebidas,30,55,15,1650,1200
+2026-10-30,Frappé,Bebidas,13,65,20,845,585
+2026-10-30,Té chai,Bebidas,16,50,12,800,608
+2026-10-30,Pan dulce,Panadería,38,22,8,836,532
+2026-10-30,Croissant,Panadería,19,38,14,722,456
+2026-10-30,Baguette de jamón,Alimentos,11,85,38,935,517
+2026-10-30,Ensalada,Alimentos,7,95,42,665,371
+2026-10-31,Café americano,Bebidas,43,35,9,1505,1118
+2026-10-31,Latte,Bebidas,36,55,15,1980,1440
+2026-10-31,Frappé,Bebidas,31,65,20,2015,1395
+2026-10-31,Té chai,Bebidas,14,50,12,700,532
+2026-10-31,Pan dulce,Panadería,45,22,8,990,630
+2026-10-31,Croissant,Panadería,15,38,14,570,360
+2026-10-31,Baguette de jamón,Alimentos,14,85,38,1190,658
+2026-10-31,Ensalada,Alimentos,8,95,42,760,424
